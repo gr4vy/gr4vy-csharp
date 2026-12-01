@@ -17,7 +17,7 @@ namespace Gr4vy.Models.Components
     using System.Linq;
 
     /// <summary>
-    /// Indicates the amount type unit for the subscription. Allowed values are: `FIXED`, `VARIABLE`.
+    /// Indicates the amount type for the subscription. Allowed values are: `FIXED`, `VARIABLE`.
     /// </summary>
     [JsonConverter(typeof(OpenEnumConverter))]
     public class DlocalPIXSubscriptionAmountOptionsType : IEquatable<DlocalPIXSubscriptionAmountOptionsType>, IOpenEnum<string>

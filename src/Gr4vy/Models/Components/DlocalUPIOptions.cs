@@ -16,10 +16,10 @@ namespace Gr4vy.Models.Components
     public class DlocalUPIOptions
     {
         /// <summary>
-        /// Passes `wallet` data to the dLocal API for those connectors that need it.
+        /// Passes `subscription` data to the dLocal API when enrolling a UPI recurring mandate. Required to tokenize a recurring payment.
         /// </summary>
-        [JsonProperty("wallet", Required = Newtonsoft.Json.Required.Default, NullValueHandling = NullValueHandling.Include)]
-        public OptionalNullable<DlocalUPIWalletOptions?> Wallet { get; set; }
-        public bool ShouldSerializeWallet() => Wallet.IsSet;
+        [JsonProperty("subscription", Required = Newtonsoft.Json.Required.Default, NullValueHandling = NullValueHandling.Include)]
+        public OptionalNullable<DlocalUPISubscriptionOptions?> Subscription { get; set; }
+        public bool ShouldSerializeSubscription() => Subscription.IsSet;
     }
 }

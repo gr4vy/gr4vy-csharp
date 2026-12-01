@@ -20,18 +20,6 @@ namespace Gr4vy.Models.Components
     public class ThreeDSecureDataV2
     {
         /// <summary>
-        /// The cardholder authentication value or AAV.
-        /// </summary>
-        [JsonProperty("cavv", Required = Newtonsoft.Json.Required.Always)]
-        public string Cavv { get; set; } = default!;
-
-        /// <summary>
-        /// The ecommerce indicator for the 3DS transaction.
-        /// </summary>
-        [JsonProperty("eci", Required = Newtonsoft.Json.Required.Always)]
-        public string Eci { get; set; } = default!;
-
-        /// <summary>
         /// The version of 3-D Secure that was used.
         /// </summary>
         [JsonProperty("version", Required = Newtonsoft.Json.Required.Always)]
@@ -51,6 +39,20 @@ namespace Gr4vy.Models.Components
         public bool ShouldSerializeScheme() => Scheme.IsSet;
 
         /// <summary>
+        /// The cardholder authentication value or AAV. May be null or omitted when `directory_response` is `I`.
+        /// </summary>
+        [JsonProperty("cavv", Required = Newtonsoft.Json.Required.Default, NullValueHandling = NullValueHandling.Include)]
+        public OptionalNullable<string?> Cavv { get; set; }
+        public bool ShouldSerializeCavv() => Cavv.IsSet;
+
+        /// <summary>
+        /// The ecommerce indicator for the 3DS transaction. May be null or omitted when `directory_response` is `I`.
+        /// </summary>
+        [JsonProperty("eci", Required = Newtonsoft.Json.Required.Default, NullValueHandling = NullValueHandling.Include)]
+        public OptionalNullable<string?> Eci { get; set; }
+        public bool ShouldSerializeEci() => Eci.IsSet;
+
+        /// <summary>
         /// The transaction status after a the 3DS challenge. This will be null in case of a frictionless 3DS flow.
         /// </summary>
         [JsonProperty("authentication_response", Required = Newtonsoft.Json.Required.Default, NullValueHandling = NullValueHandling.Include)]
@@ -58,9 +60,10 @@ namespace Gr4vy.Models.Components
         public bool ShouldSerializeAuthenticationResponse() => AuthenticationResponse.IsSet;
 
         /// <summary>
-        /// The transaction identifier.
+        /// The transaction identifier. May be null or omitted when `directory_response` is `I`.
         /// </summary>
-        [JsonProperty("directory_transaction_id", Required = Newtonsoft.Json.Required.Always)]
-        public string DirectoryTransactionId { get; set; } = default!;
+        [JsonProperty("directory_transaction_id", Required = Newtonsoft.Json.Required.Default, NullValueHandling = NullValueHandling.Include)]
+        public OptionalNullable<string?> DirectoryTransactionId { get; set; }
+        public bool ShouldSerializeDirectoryTransactionId() => DirectoryTransactionId.IsSet;
     }
 }

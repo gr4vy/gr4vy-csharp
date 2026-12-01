@@ -20,6 +20,20 @@ namespace Gr4vy.Models.Components
     public class DlocalPIXSubscriptionOptions
     {
         /// <summary>
+        /// Defines subscription start date. Must be provided in ISO 8601 format (`YYYY-MM-DD`). If not specified, the default is the current date.
+        /// </summary>
+        [JsonProperty("start_date", Required = Newtonsoft.Json.Required.Default, NullValueHandling = NullValueHandling.Include)]
+        public OptionalNullable<string?> StartDate { get; set; }
+        public bool ShouldSerializeStartDate() => StartDate.IsSet;
+
+        /// <summary>
+        /// Defines subscription expiration date. Must be provided in ISO 8601 format (`YYYY-MM-DD`). If not provided, the subscription will not expire.
+        /// </summary>
+        [JsonProperty("end_date", Required = Newtonsoft.Json.Required.Default, NullValueHandling = NullValueHandling.Include)]
+        public OptionalNullable<string?> EndDate { get; set; }
+        public bool ShouldSerializeEndDate() => EndDate.IsSet;
+
+        /// <summary>
         /// Passes `subscription.amount` to the dLocal API for those connectors that need it.
         /// </summary>
         [JsonProperty("amount", Required = Newtonsoft.Json.Required.Default, NullValueHandling = NullValueHandling.Include)]
@@ -30,20 +44,6 @@ namespace Gr4vy.Models.Components
         /// Indicates the frequency unit for the subscription. Allowed values are: `WEEKLY`, `MONTHLY`, `QUARTERLY`, `SEMI_ANNUAL`, `ANNUAL`.
         /// </summary>
         [JsonProperty("frequency", Required = Newtonsoft.Json.Required.Always)]
-        public Frequency Frequency { get; set; } = default!;
-
-        /// <summary>
-        /// Defines subscription start date. Must be provided in ISO 8601 format `(YYYY-MM-DD`). If not specified, The default is the current date.
-        /// </summary>
-        [JsonProperty("start_date", Required = Newtonsoft.Json.Required.Default, NullValueHandling = NullValueHandling.Include)]
-        public OptionalNullable<string?> StartDate { get; set; }
-        public bool ShouldSerializeStartDate() => StartDate.IsSet;
-
-        /// <summary>
-        /// Defines subscription expiration date. Must be provided in ISO 8601 format `(YYYY-MM-DD`). If not provided, the subscription will not expire.
-        /// </summary>
-        [JsonProperty("end_date", Required = Newtonsoft.Json.Required.Default, NullValueHandling = NullValueHandling.Include)]
-        public OptionalNullable<string?> EndDate { get; set; }
-        public bool ShouldSerializeEndDate() => EndDate.IsSet;
+        public DlocalPIXSubscriptionOptionsFrequency Frequency { get; set; } = default!;
     }
 }

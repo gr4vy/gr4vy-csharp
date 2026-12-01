@@ -1,4 +1,4 @@
-# Frequency
+# DlocalPIXSubscriptionOptionsFrequency
 
 Indicates the frequency unit for the subscription. Allowed values are: `WEEKLY`, `MONTHLY`, `QUARTERLY`, `SEMI_ANNUAL`, `ANNUAL`.
 
@@ -7,10 +7,10 @@ Indicates the frequency unit for the subscription. Allowed values are: `WEEKLY`,
 ```csharp
 using Gr4vy.Models.Components;
 
-var value = Frequency.Weekly;
+var value = DlocalPIXSubscriptionOptionsFrequency.Weekly;
 
 // Open enum: use .Of() to create instances from custom string values
-var custom = Frequency.Of("custom_value");
+var custom = DlocalPIXSubscriptionOptionsFrequency.Of("custom_value");
 ```
 
 

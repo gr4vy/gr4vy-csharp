@@ -20,18 +20,6 @@ namespace Gr4vy.Models.Components
     public class ThreeDSecureDataV1
     {
         /// <summary>
-        /// The cardholder authentication value or AAV.
-        /// </summary>
-        [JsonProperty("cavv", Required = Newtonsoft.Json.Required.Always)]
-        public string Cavv { get; set; } = default!;
-
-        /// <summary>
-        /// The ecommerce indicator for the 3DS transaction.
-        /// </summary>
-        [JsonProperty("eci", Required = Newtonsoft.Json.Required.Always)]
-        public string Eci { get; set; } = default!;
-
-        /// <summary>
         /// The version of 3-D Secure that was used.
         /// </summary>
         [JsonProperty("version", Required = Newtonsoft.Json.Required.Always)]
@@ -49,6 +37,18 @@ namespace Gr4vy.Models.Components
         [JsonProperty("scheme", Required = Newtonsoft.Json.Required.Default, NullValueHandling = NullValueHandling.Include)]
         public OptionalNullable<CardScheme?> Scheme { get; set; }
         public bool ShouldSerializeScheme() => Scheme.IsSet;
+
+        /// <summary>
+        /// The cardholder authentication value or AAV.
+        /// </summary>
+        [JsonProperty("cavv", Required = Newtonsoft.Json.Required.Always)]
+        public string Cavv { get; set; } = default!;
+
+        /// <summary>
+        /// The ecommerce indicator for the 3DS transaction.
+        /// </summary>
+        [JsonProperty("eci", Required = Newtonsoft.Json.Required.Always)]
+        public string Eci { get; set; } = default!;
 
         /// <summary>
         /// The response for the 3DS authentication call.
