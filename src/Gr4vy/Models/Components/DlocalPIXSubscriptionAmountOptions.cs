@@ -20,13 +20,13 @@ namespace Gr4vy.Models.Components
     public class DlocalPIXSubscriptionAmountOptions
     {
         /// <summary>
-        /// Indicates the amount type unit for the subscription. Allowed values are: `FIXED`, `VARIABLE`.
+        /// Indicates the amount type for the subscription. Allowed values are: `FIXED`, `VARIABLE`.
         /// </summary>
         [JsonProperty("type", Required = Newtonsoft.Json.Required.Always)]
         public DlocalPIXSubscriptionAmountOptionsType Type { get; set; } = default!;
 
         /// <summary>
-        /// Fixed subscription amount in local currency. Required only for fixed amount subscriptions depending on the payment method.
+        /// Fixed subscription amount in local currency. Required only for fixed amount subscriptions.
         /// </summary>
         [JsonProperty("value", Required = Newtonsoft.Json.Required.Default, NullValueHandling = NullValueHandling.Include)]
         public OptionalNullable<string?> Value { get; set; }

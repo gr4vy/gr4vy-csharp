@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: dff72156-4bdf-460f-b5b3-0759c9c474fb
 management:
-  docChecksum: f76dedeb82d04d1e684d353da8d72ae5
+  docChecksum: 44a522f7a3445b892f3254b255b6006d
   docVersion: 1.0.0
-  speakeasyVersion: 1.812.1
-  generationVersion: 2.968.17
-  releaseVersion: 3.0.0
-  configChecksum: 9d4d2dd3261b2a8424aa963a6ab9716c
+  speakeasyVersion: 1.813.1
+  generationVersion: 2.969.4
+  releaseVersion: 3.0.1
+  configChecksum: f4bf42239e4990c2b3cdeaded95078b4
   repoURL: https://github.com/gr4vy/gr4vy-csharp.git
   installationURL: https://github.com/gr4vy/gr4vy-csharp
   published: true
 persistentEdits:
-  generation_id: e3f8f8ec-714c-4679-9805-13d9131dff91
-  pristine_commit_hash: ee9bb188d578d0b7cffca70122a3170fdeca7244
-  pristine_tree_hash: 01c2d00fb2469e6c41a1f9cafcb667ab2e875d70
+  generation_id: 43b6b02d-557c-49bb-9911-bd46f8155cce
+  pristine_commit_hash: 99889c297e7402a89b0916ca67eed50265a0b730
+  pristine_tree_hash: d04fc31c28c60899d65d7cfab4aada5b09ce8698
 features:
   csharp:
     additionalDependencies: 0.1.0
@@ -478,28 +478,40 @@ trackedFiles:
     pristine_git_object: e99d5806be0502bbb1ee9fd136d53e3531033af9
   docs/Models/Components/DlocalPIXSubscriptionAmountOptions.md:
     id: 370fe23b3735
-    last_write_checksum: sha1:8b4302ea68f85c7d018c63f4fe1c1a79843cfede
-    pristine_git_object: aaacb92a4ba258d1563740611595c26a183dd7a3
+    last_write_checksum: sha1:e2df1a68e3d118baa05c5922fd1f45fc2ce039ee
+    pristine_git_object: 6242e7456330dac71557f00444fddb399ecb3608
   docs/Models/Components/DlocalPIXSubscriptionAmountOptionsType.md:
     id: 74925839c783
-    last_write_checksum: sha1:ac57378e6bb23c9cd6f603e2e20d8923062689f7
-    pristine_git_object: ff2b9f21a2de301cb9400cdf695449b6feea8c5b
+    last_write_checksum: sha1:fe3540a70c8eb498cb118aebd8ec426319008f1a
+    pristine_git_object: 3addf6491246706bec44a6b62067a90c4a15c51e
   docs/Models/Components/DlocalPIXSubscriptionOptions.md:
     id: 59afc1df553c
-    last_write_checksum: sha1:66e647d6a19dc694b32a295355891123f7805821
-    pristine_git_object: 04bd096d4861d7196e9f5421fc82d80e49985d33
+    last_write_checksum: sha1:abf00464c20948eaa23e3cffae47d1a06d0eaca8
+    pristine_git_object: dc245eed75934b3a8c813bc4afc3f4e14731c980
+  docs/Models/Components/DlocalPIXSubscriptionOptionsFrequency.md:
+    id: bd7ca8dcdd16
+    last_write_checksum: sha1:2561da2dee328016cc1460d5668e11f0289f0dd7
+    pristine_git_object: 7d473c7100cf1f775100018c3d55771d9028a911
   docs/Models/Components/DlocalUPIOptions.md:
     id: 5bc7a272549f
-    last_write_checksum: sha1:d507dacadfb6867a7c0d4fdf8ea46a275b540a5e
-    pristine_git_object: 17a691d73d7c09d26ca1949e88884673641efd34
-  docs/Models/Components/DlocalUPIRecurringInfoOptions.md:
-    id: 6f63fe5a7946
-    last_write_checksum: sha1:4dac50ecf31e21f5965dcf95fbbcdc15d9172c11
-    pristine_git_object: d232164fbc8659a600f5867f6e134ca906cca398
-  docs/Models/Components/DlocalUPIWalletOptions.md:
-    id: a46a6b429df5
-    last_write_checksum: sha1:9158b6ff248de458283da03323b555dc1faba9a7
-    pristine_git_object: a9e83379ce2592b771315d94eed3f0a24b3c2e0c
+    last_write_checksum: sha1:e3c20bafb4e7a15db84ac288ec4945a05b11813b
+    pristine_git_object: b117ce8078171083edcfc52553675b7322c22eda
+  docs/Models/Components/DlocalUPISubscriptionAmountOptions.md:
+    id: 6f1a74c9de82
+    last_write_checksum: sha1:d9416b6fe70bea5dba37ad3793588cf1cc5b98c3
+    pristine_git_object: eb61052c74fa6fba2e2de3cb1668cdee65267fae
+  docs/Models/Components/DlocalUPISubscriptionAmountOptionsType.md:
+    id: 8576b2fe708b
+    last_write_checksum: sha1:b51a595cd97d463f20fb1376a46ee1d06d2b648a
+    pristine_git_object: 3500c7c2518ce44fb1d917fccf3b9ea67ea57c70
+  docs/Models/Components/DlocalUPISubscriptionOptions.md:
+    id: 80f6d9c2b59e
+    last_write_checksum: sha1:00a0248db22e876e2443c94645384f31f0979a0e
+    pristine_git_object: 766b18ba179010b01b7c632edeacca417dc319d0
+  docs/Models/Components/DlocalUPISubscriptionOptionsFrequency.md:
+    id: 93c42385f1a1
+    last_write_checksum: sha1:c37c2e733dbf7387d977402257dedfd07db955cf
+    pristine_git_object: aa9fa42032e8a65a12bb105ffb248e693492478f
   docs/Models/Components/DlocalWalletOptions.md:
     id: 5e5a89ff60ea
     last_write_checksum: sha1:587e97c7a8de494be42a9bf895ce421a36246471
@@ -592,10 +604,6 @@ trackedFiles:
     id: 38b90a3ed5a3
     last_write_checksum: sha1:b528533976ec99170d743070c755b5b579c9f8c6
     pristine_git_object: 646836859de80a8e56512944048ae74f59ea9e38
-  docs/Models/Components/Frequency.md:
-    id: b96b842e0182
-    last_write_checksum: sha1:6df17a251b4c9050b17a4325ad70138024b7d690
-    pristine_git_object: 7db90c9c3ca4e0846328e5e7353bfd291afe8feb
   docs/Models/Components/GiftCard.md:
     id: e2686be6f3e3
     last_write_checksum: sha1:1dd0ee8fa5361f3e0aabe43654d3dc4d02969956
@@ -1460,10 +1468,6 @@ trackedFiles:
     id: d15ef6b72d6b
     last_write_checksum: sha1:12507f2d8f269b8a8c7188160970b5c053870452
     pristine_git_object: da4fe569e319a48ad81ba13e4c3c9061bd7a0751
-  docs/Models/Components/SubscriptionFrequencyUnit.md:
-    id: eacd72123d03
-    last_write_checksum: sha1:b66277a8ce4e4f256dcc616064cefb91821a97ce
-    pristine_git_object: 6f6a294778bbcd909b67bad9caa27b5c00c2a695
   docs/Models/Components/TaxId.md:
     id: 6886173dbe90
     last_write_checksum: sha1:39257b912a2d9cce416498be666c15f4aa213734
@@ -1482,12 +1486,12 @@ trackedFiles:
     pristine_git_object: 0f11822d5790a6fc9a84d789611ea360da98fe08
   docs/Models/Components/ThreeDSecureDataV1.md:
     id: 1a12a5b93904
-    last_write_checksum: sha1:b495a59f55228ed352be941e2b808c33ca7514c7
-    pristine_git_object: 8cd2b297256a12cf516e174b5905f4214c780a7b
+    last_write_checksum: sha1:90938f77ae23aea32f043dc3d429281b8026ba7c
+    pristine_git_object: 71d21e850b07e05e3185a12b75433f80860a0be1
   docs/Models/Components/ThreeDSecureDataV2.md:
     id: 8aceaa559e6b
-    last_write_checksum: sha1:59697ae23a45c7e8b7bc5ef72fd217a1140956f1
-    pristine_git_object: 15a1a0b956d9b0f8d9609be88684cdad4100df15
+    last_write_checksum: sha1:26d3c1a9e0395e6ef40ac8944ec4796628a9188c
+    pristine_git_object: 46f46bd5afe041325c7dfb618c83adf77c07931a
   docs/Models/Components/ThreeDSecureError.md:
     id: 8e5915ac2783
     last_write_checksum: sha1:a6f2900336afc4d49b5233624c3c9d6c0ae8d9c8
@@ -2610,8 +2614,8 @@ trackedFiles:
     pristine_git_object: 47e4aae45de7f5d7a69eb67926a50ce82051de38
   src/Gr4vy/Gr4vy.csproj:
     id: 76fb0924ceb4
-    last_write_checksum: sha1:77274956ed7386626178af6f139bf9afe2aabf24
-    pristine_git_object: bbb061661f66d8e26e574f91a02cc3201bdce7a8
+    last_write_checksum: sha1:e55c8587faab0da480ffc0c62b3bfbf953fa24b5
+    pristine_git_object: 977e10edaa9c467a9b1e0563c1945ab68fb53443
   src/Gr4vy/Gr4vySDK.cs:
     id: 78d019c58e3f
     last_write_checksum: sha1:42798416e271ab46961e81505088b60a0e045e68
@@ -3058,28 +3062,40 @@ trackedFiles:
     pristine_git_object: 82bfa5545ad32fc253865919ea7355922d4b8fa0
   src/Gr4vy/Models/Components/DlocalPIXSubscriptionAmountOptions.cs:
     id: 31f9e9d9003e
-    last_write_checksum: sha1:b1e5c2222fe8127c375d21bf7d7df11deae36904
-    pristine_git_object: 66d96c0a134e82a9bdf99eb4b1dbdedf313276cb
+    last_write_checksum: sha1:c50d5838f8c2aaa438b57299b9472b279bf11c11
+    pristine_git_object: 2e22302f932aa062bdf1f6d603e7f283fd905e07
   src/Gr4vy/Models/Components/DlocalPIXSubscriptionAmountOptionsType.cs:
     id: 3dcb2cd111ca
-    last_write_checksum: sha1:f1ae6d785f2ee6398b6c13a35bc8b4a158bc1325
-    pristine_git_object: 04633197d0ac5a344f1288a6b0ea9e9a314177af
+    last_write_checksum: sha1:26d3617468ee86870154a5161779da979710dfe8
+    pristine_git_object: 191afba682b87bb0bd469262a1cd05a653f01602
   src/Gr4vy/Models/Components/DlocalPIXSubscriptionOptions.cs:
     id: 34b6ea6f6a92
-    last_write_checksum: sha1:959ea30e4fabf092eea2685350f4f56b3f2206b0
-    pristine_git_object: fc052a47ed77f7b81ac02a4d8e0b63d46d96d403
+    last_write_checksum: sha1:32ad2d83dea66a10bd58d563e722b4e9ba69b403
+    pristine_git_object: 75127b3057caae979beed0195a3a69f9d6f35336
+  src/Gr4vy/Models/Components/DlocalPIXSubscriptionOptionsFrequency.cs:
+    id: a0efccc055c8
+    last_write_checksum: sha1:445b9b5b0b354e6e149f08e0f8645de3295264c8
+    pristine_git_object: 3f8278fc502a1fbf597306518a80d2967c0df6c2
   src/Gr4vy/Models/Components/DlocalUPIOptions.cs:
     id: 0763b8d68bd3
-    last_write_checksum: sha1:36f01e912c742bc25aa7e7d5f3a0a638516d994f
-    pristine_git_object: ddae559b59585a303b187e7378c28e368270dd99
-  src/Gr4vy/Models/Components/DlocalUPIRecurringInfoOptions.cs:
-    id: e5cddf906919
-    last_write_checksum: sha1:2a9d18d3ab8d9a68d566e3177f81c83223d3b0be
-    pristine_git_object: e0d48ca1407419b4c231c2f0d015a67530a92628
-  src/Gr4vy/Models/Components/DlocalUPIWalletOptions.cs:
-    id: f8f21d7960d1
-    last_write_checksum: sha1:f6ce0a39dd505baaad20cd0c3478f2a5e035463c
-    pristine_git_object: 9bfee18abefe07acb68d957f61a92a01d1fce201
+    last_write_checksum: sha1:9c24cb95d404ff24978f904a11574577e6615e77
+    pristine_git_object: e6b25f8c0b4c1859c91ff8357622ffbe0914dbf8
+  src/Gr4vy/Models/Components/DlocalUPISubscriptionAmountOptions.cs:
+    id: 409e75663e60
+    last_write_checksum: sha1:7c641db2f41b9c265461d08a92f41f6c68462011
+    pristine_git_object: b77cdd54112027d4653075cba7bd85fe5f04d0ef
+  src/Gr4vy/Models/Components/DlocalUPISubscriptionAmountOptionsType.cs:
+    id: f4f5e1c1fe5e
+    last_write_checksum: sha1:5fc2097294366e401b84419f34171196a40e4c35
+    pristine_git_object: 66c75a7fd46cbea021c1a6e0d254d20968e4e107
+  src/Gr4vy/Models/Components/DlocalUPISubscriptionOptions.cs:
+    id: 373fd73c10b2
+    last_write_checksum: sha1:9e700cd6f66a34edfcf6c2dc99f16912b1554a88
+    pristine_git_object: e883a6f183675c205922b829e6cd71ea13a2ac1f
+  src/Gr4vy/Models/Components/DlocalUPISubscriptionOptionsFrequency.cs:
+    id: 7e64e49e530f
+    last_write_checksum: sha1:c66f7ed045768236975690fd630533ca8a7cff2d
+    pristine_git_object: c548f908eeeed95f1bac56bdd34c757319fbd1d3
   src/Gr4vy/Models/Components/DlocalWalletOptions.cs:
     id: 20f8c8875c23
     last_write_checksum: sha1:350b3349ed8054505606e3133f7364e2f9685ca2
@@ -3172,10 +3188,6 @@ trackedFiles:
     id: 7252ab9f94f2
     last_write_checksum: sha1:5239c413c49c97db3d2b14211091e0b534af684b
     pristine_git_object: 3588ab0be879536890e6c1c6ed7ec326cb28bce8
-  src/Gr4vy/Models/Components/Frequency.cs:
-    id: 2623ea5fde35
-    last_write_checksum: sha1:bbdf9b18abfa3520f3535ed71ba80b0e4bfce097
-    pristine_git_object: a84f378047b231afc8962a3af8510e8f122d02c5
   src/Gr4vy/Models/Components/GiftCard.cs:
     id: ceb906be9d08
     last_write_checksum: sha1:ece0efc188e8a655c1130c489a8c06eb5a7c258a
@@ -4040,10 +4052,6 @@ trackedFiles:
     id: 824656823bca
     last_write_checksum: sha1:ee0be97e2693979fac655f203617cd29166f1a1a
     pristine_git_object: 1823d4eb0f46fd326a36da1a3b6ba9739651c56d
-  src/Gr4vy/Models/Components/SubscriptionFrequencyUnit.cs:
-    id: 46e7ddce7395
-    last_write_checksum: sha1:9cb7e78772a865fcc20ab9cffdf6758071f4888e
-    pristine_git_object: 79801c77a65063736bdd47d9348f658527ca2b80
   src/Gr4vy/Models/Components/TaxId.cs:
     id: 446979be4565
     last_write_checksum: sha1:1d975cb58a82c0428529795fe8a4376296a7ca69
@@ -4062,12 +4070,12 @@ trackedFiles:
     pristine_git_object: c2b21259b0df0272b4e2b7eb79381004d89400fe
   src/Gr4vy/Models/Components/ThreeDSecureDataV1.cs:
     id: d87bfd9dfb24
-    last_write_checksum: sha1:2c4f4df88c572b2c938ffe053134a5f52a7644da
-    pristine_git_object: 3012c06351119464092af31616f8f8adde0703a0
+    last_write_checksum: sha1:6e9b63f7a72f6d2b130915e0f04c8b8e407f4068
+    pristine_git_object: 0ca46ef229d8cbb6b804f525bea6349ce7841e90
   src/Gr4vy/Models/Components/ThreeDSecureDataV2.cs:
     id: fb76307ac6df
-    last_write_checksum: sha1:a0ab86c750b6b3f1e622d7e60eb9aa903edba438
-    pristine_git_object: edf9701e0fe5ded29852da38e54ebadac715583a
+    last_write_checksum: sha1:ca630a64bcd86290f2839e216ad9dab29adffd32
+    pristine_git_object: 7ccae40d5ba69435239304b3a3e9325d8393c265
   src/Gr4vy/Models/Components/ThreeDSecureError.cs:
     id: 6dfe8d068362
     last_write_checksum: sha1:0f9ea2c6214d0e349136d66d0af3ad9cc2d8ea7b
@@ -5010,8 +5018,8 @@ trackedFiles:
     pristine_git_object: a7053ccd58775f2c7ff2f6401ba068fb96871c48
   src/Gr4vy/SDKConfig.cs:
     id: 0e727b36146b
-    last_write_checksum: sha1:6c71e5717eaab9634bb1c5e0e45090deb4e7a711
-    pristine_git_object: ce015b4527f1af44b1a247266ebeb6ba0f63de58
+    last_write_checksum: sha1:bf5e8093d8930caa1f9008acb85cd0535c744832
+    pristine_git_object: 64e05c6ffefcb923a3b65155c44b8d03c8d6a1bf
   src/Gr4vy/Sessions.cs:
     id: c84a7fed2fbf
     last_write_checksum: sha1:1f2b7e0e8d27eba9688df32b3cc9fa7067b1b7e8
@@ -5050,8 +5058,8 @@ trackedFiles:
     pristine_git_object: 43995931e0ad9691940abd0276c53a38720baf63
   src/Gr4vy/Utils/Constants.cs:
     id: ad1333e279e9
-    last_write_checksum: sha1:3f5de69a242bab87528b2dd605868207d2e7bb59
-    pristine_git_object: 0e02c482ee7b5613b722a51505f99c4dd7badaf8
+    last_write_checksum: sha1:164cff7e28d4836bd0a3630f22e89acc2ddfff7d
+    pristine_git_object: 2d2860bc5bec3d4ea5bcb8c1417ce2601189d913
   src/Gr4vy/Utils/DecimalStrConverter.cs:
     id: e52059f09f9a
     last_write_checksum: sha1:30c79fed5d459d48e9c6083d5cfe4ee23356478b
@@ -9471,6 +9479,7 @@ examples:
           application/json: {"type": "error", "code": "gateway_timeout", "status": 504, "message": "Request could not be processed"}
 examplesVersion: 1.0.2
 generatedTests: {}
+releaseNotes: "## Csharp SDK Changes:\n* `Gr4vy.Transactions.Create()`:  `request.transactionCreate` **Changed** (Breaking ⚠️)\n* `Gr4vy.Transactions.Update()`: \n  *  `request.transactionUpdate.ConnectionOptions.DlocalUpi` **Changed** (Breaking ⚠️)\n* `Gr4vy.PaymentLinks.Create()`: \n  *  `request.paymentLinkCreate.ConnectionOptions.DlocalUpi` **Changed** (Breaking ⚠️)\n"
 generatedFiles:
   - .gitattributes
   - Gr4vy.sln
