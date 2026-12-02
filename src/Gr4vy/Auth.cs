@@ -58,6 +58,7 @@ public static class JWTScope
     public const string PaymentMethodDefinitionsWrite = "payment-method-definitions.write";
     public const string PaymentMethodsRead = "payment-methods.read";
     public const string PaymentMethodsWrite = "payment-methods.write";
+    public const string PaymentMethodsDetokenizationRead = "payment-methods.detokenization.read";
     public const string PaymentOptionsRead = "payment-options.read";
     public const string PaymentOptionsWrite = "payment-options.write";
     public const string PaymentServiceDefinitionsRead = "payment-service-definitions.read";
