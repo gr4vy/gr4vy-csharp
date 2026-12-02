@@ -20,7 +20,7 @@ targets:
         sourceRevisionDigest: sha256:a6500cdd46477c129ff16f7726ec1a5be3a8144a0c0d8ac0880e9b225f4d8aa0
         sourceBlobDigest: sha256:5ce889965f5555d539caf73a7148c703f3e0cd334323e93b5fd0cf721a8d9f20
         codeSamplesNamespace: openapi-csharp-code-samples
-        codeSamplesRevisionDigest: sha256:bb0a22b9bef9ff566a687f7a29546f2d732b8a03b01d1e6092e1dac9d1f56da7
+        codeSamplesRevisionDigest: sha256:f7d151dc87fb0b65bb47f0a8fc9a9fbcde29aacf15482eedff552a383465ad49
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: latest
