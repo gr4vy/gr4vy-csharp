@@ -27,6 +27,8 @@ namespace Gr4vy
     public interface IMerchantAccounts
     {
         public IThreeDsConfiguration ThreeDsConfiguration { get; }
+
+        public INetworkTokenEnrollments NetworkTokenEnrollments { get; }
         /// <summary>
         /// List all merchant accounts.
         /// </summary>
@@ -155,10 +157,17 @@ namespace Gr4vy
         /// </summary>
         public IThreeDsConfiguration ThreeDsConfiguration { get; private set; }
 
+        /// <summary>
+        /// NetworkTokenEnrollments SubSDK.
+        /// <see cref="INetworkTokenEnrollments"/>
+        /// </summary>
+        public INetworkTokenEnrollments NetworkTokenEnrollments { get; private set; }
+
         public MerchantAccounts(SDKConfig config)
         {
             SDKConfiguration = config;
             ThreeDsConfiguration = new ThreeDsConfiguration(SDKConfiguration);
+            NetworkTokenEnrollments = new NetworkTokenEnrollments(SDKConfiguration);
         }
 
         /// <summary>
