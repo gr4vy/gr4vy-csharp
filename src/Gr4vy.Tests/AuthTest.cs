@@ -260,4 +260,29 @@ rw==
             Is.Not.EqualTo(newJwt.Claims.First(c => c.Type == JwtRegisteredClaimNames.Iat).Value)
         );
     }
+
+    [Test]
+    public void UpdateToken_ShouldKeepEmbedParamsAndCheckoutSessionWhenNoneAreProvided()
+    {
+        var originalToken = Auth.GetEmbedToken(
+            privateKey: PrivateKey,
+            embedParams: _embedParams,
+            checkoutSessionId: "session-123"
+        );
+
+        var newToken = Auth.UpdateToken(token: originalToken, privateKey: PrivateKey);
+
+        var handler = new JwtSecurityTokenHandler();
+        var originalJwt = handler.ReadJwtToken(originalToken);
+        var newJwt = handler.ReadJwtToken(newToken);
+
+        Assert.That(
+            newJwt.Claims.First(c => c.Type == "embed").Value,
+            Is.EqualTo(originalJwt.Claims.First(c => c.Type == "embed").Value)
+        );
+        Assert.That(
+            newJwt.Claims.First(c => c.Type == "checkout_session_id").Value,
+            Is.EqualTo("session-123")
+        );
+    }
 }

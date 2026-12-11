@@ -253,6 +253,21 @@ public class Auth
             .Select(s => s.Value)
             .ToList();
 
+        if (embedParams == null)
+        {
+            var previousEmbed = jwtToken.Claims.FirstOrDefault(c => c.Type == JWTScope.Embed);
+            if (previousEmbed != null)
+            {
+                embedParams = System.Text.Json.JsonSerializer.Deserialize<
+                    Dictionary<string, object>
+                >(previousEmbed.Value);
+            }
+        }
+
+        checkoutSessionId ??= jwtToken
+            .Claims.FirstOrDefault(c => c.Type == "checkout_session_id")
+            ?.Value;
+
         return GetToken(
             privateKey,
             scopes ?? previousScopes,
