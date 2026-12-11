@@ -285,4 +285,41 @@ rw==
             Is.EqualTo("session-123")
         );
     }
+
+    [Test]
+    public void UpdateToken_ShouldReplaceEmbedParamsAndCheckoutSessionWhenProvided()
+    {
+        var originalToken = Auth.GetEmbedToken(
+            privateKey: PrivateKey,
+            embedParams: _embedParams,
+            checkoutSessionId: "session-123"
+        );
+        var newEmbedParams = new Dictionary<string, object>
+        {
+            ["amount"] = 1000,
+            ["currency"] = "EUR",
+            ["connection_options"] = new Dictionary<string, object>
+            {
+                ["adyen-card"] = new Dictionary<string, object> { ["merchantAccount"] = "new" },
+            },
+        };
+
+        var newToken = Auth.UpdateToken(
+            token: originalToken,
+            privateKey: PrivateKey,
+            embedParams: newEmbedParams,
+            checkoutSessionId: "session-456"
+        );
+
+        var newJwt = new JwtSecurityTokenHandler().ReadJwtToken(newToken);
+
+        Assert.That(
+            newJwt.Claims.First(c => c.Type == "embed").Value,
+            Is.EqualTo(System.Text.Json.JsonSerializer.Serialize(newEmbedParams))
+        );
+        Assert.That(
+            newJwt.Claims.First(c => c.Type == "checkout_session_id").Value,
+            Is.EqualTo("session-456")
+        );
+    }
 }
