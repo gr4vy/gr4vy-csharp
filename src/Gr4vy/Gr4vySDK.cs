@@ -338,7 +338,7 @@ namespace Gr4vy
         /// </summary>
         public class SDKBuilder
         {
-            private SDKConfig _sdkConfig = new SDKConfig(client: new SpeakeasyHttpClient());
+            private SDKConfig _sdkConfig = new SDKConfig(client: null, createDefaultClient: false);
 
             public SDKBuilder() { }
 
@@ -425,6 +425,7 @@ namespace Gr4vy
               if (_sdkConfig.SecuritySource == null) {
                   throw new ArgumentException("securitySource cannot be null. One of `BearerAuth` or `bearerAuthSource` needs to be defined.");
               }
+              _sdkConfig.Client ??= new SpeakeasyHttpClient();
               return new Gr4vySDK(_sdkConfig);
             }
 

@@ -1,4 +1,4 @@
-speakeasyVersion: 1.814.2
+speakeasyVersion: 1.814.3
 sources:
     -OAS:
         sourceNamespace: openapi
@@ -8,8 +8,8 @@ sources:
             - latest
     openapi:
         sourceNamespace: openapi
-        sourceRevisionDigest: sha256:229c1adaba411b554c5d9baa3ad249eee146f67a838b39b50cd4964950c1ed72
-        sourceBlobDigest: sha256:003299ac9c2ba19e8e4c8a5c70e2871b946deae073245efa0a2e00ba983dff27
+        sourceRevisionDigest: sha256:d019273c428a7ed4a27589b2c5d106beb9aea7ea1110ff1c9dacf12ced41e41d
+        sourceBlobDigest: sha256:42c7315ea0e27741536519a3411d54a43f3e89b1344af45034fa0b25e29127cb
         tags:
             - latest
             - 1.0.0
@@ -17,10 +17,10 @@ targets:
     csharp:
         source: openapi
         sourceNamespace: openapi
-        sourceRevisionDigest: sha256:229c1adaba411b554c5d9baa3ad249eee146f67a838b39b50cd4964950c1ed72
-        sourceBlobDigest: sha256:003299ac9c2ba19e8e4c8a5c70e2871b946deae073245efa0a2e00ba983dff27
+        sourceRevisionDigest: sha256:d019273c428a7ed4a27589b2c5d106beb9aea7ea1110ff1c9dacf12ced41e41d
+        sourceBlobDigest: sha256:42c7315ea0e27741536519a3411d54a43f3e89b1344af45034fa0b25e29127cb
         codeSamplesNamespace: openapi-csharp-code-samples
-        codeSamplesRevisionDigest: sha256:da85472c69b4c70210891461f274aa359c535a1fa07ccdb5a6911891bfa6efd0
+        codeSamplesRevisionDigest: sha256:4f15f4b1bf547e3bf80dc8d4969e2412676d0d39903cf2079f68547305742c5e
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: latest

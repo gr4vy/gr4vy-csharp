@@ -16,6 +16,7 @@ generation:
     sharedNestedComponentsJan2026: false
     nameOverrideFeb2026: false
     openSingleValueEnumsOct2026: false
+    binaryContentMediaTypeDec2026: false
   auth:
     oAuth2ClientCredentialsEnabled: false
     oAuth2PasswordEnabled: false
@@ -30,7 +31,7 @@ generation:
     generateNewTests: false
     skipResponseBodyAssertions: false
 csharp:
-  version: 3.0.4
+  version: 3.0.5
   additionalDependencies:
     - package: System.IdentityModel.Tokens.Jwt
       version: 8.17.0
@@ -45,6 +46,9 @@ csharp:
   enableFormatting: false
   enableSourceLink: false
   fixFlags:
+    errorOnStreamEndBeforeSentinel: false
+    parseDecimalStringsInvariant: false
+    skipAfterSuccessHookOnError: false
     spreadAdditionalProperties: false
   flattenGlobalSecurity: true
   flatteningOrder: parameters-first
