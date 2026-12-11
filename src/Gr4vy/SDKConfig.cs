@@ -52,9 +52,13 @@ namespace Gr4vy
         /// <summary>
         /// Initializes a new instance of the SDKConfig struct with default values.
         /// </summary>
-        public SDKConfig(ISpeakeasyHttpClient? client = null)
+        public SDKConfig(ISpeakeasyHttpClient? client = null) : this(client, createDefaultClient: true)
         {
-            Client = client ?? new SpeakeasyHttpClient();
+        }
+
+        internal SDKConfig(ISpeakeasyHttpClient? client, bool createDefaultClient)
+        {
+            Client = client ?? (createDefaultClient ? new SpeakeasyHttpClient() : null!);
             ServerUrl = "";
             ServerName = null;
             ServerVariables = new Dictionary<SDKConfig.Server, Dictionary<string, string>>()
@@ -69,7 +73,7 @@ namespace Gr4vy
                 }},
             };
             MerchantAccountId = null;
-            UserAgent = "speakeasy-sdk/csharp 3.0.4 2.970.2 1.0.0 Gr4vy";
+            UserAgent = "speakeasy-sdk/csharp 3.0.5 2.973.1 1.0.0 Gr4vy";
             SecuritySource = null;
             Hooks = new SDKHooks();
             RetryConfig = null;
