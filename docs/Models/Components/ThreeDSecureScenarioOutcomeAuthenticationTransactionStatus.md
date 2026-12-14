@@ -24,4 +24,5 @@ var custom = ThreeDSecureScenarioOutcomeAuthenticationTransactionStatus.Of("cust
 | `R`       | R         |
 | `U`       | U         |
 | `C`       | C         |
+| `I`       | I         |
 | `Timeout` | timeout   |

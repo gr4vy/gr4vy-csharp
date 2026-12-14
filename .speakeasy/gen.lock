@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: dff72156-4bdf-460f-b5b3-0759c9c474fb
 management:
-  docChecksum: 67e8300c685b01c72e1728cec16ef041
+  docChecksum: e61e7c24f9df9161d28a0ef8975f7299
   docVersion: 1.0.0
   speakeasyVersion: 1.814.3
   generationVersion: 2.973.1
-  releaseVersion: 3.0.7
-  configChecksum: e55700301f9086f27fdb02c38b7d5411
+  releaseVersion: 3.0.8
+  configChecksum: 468c96ae5253884ea02264f7a3c27f46
   repoURL: https://github.com/gr4vy/gr4vy-csharp.git
   installationURL: https://github.com/gr4vy/gr4vy-csharp
   published: true
 persistentEdits:
-  generation_id: f14eeb40-5622-42fc-bb22-787cdb969738
-  pristine_commit_hash: 6d4c606efda7b2f9c22df4948726f23d820a88aa
-  pristine_tree_hash: 46fe0ed52df39c6fcc663d2d8930cc1e21999ce0
+  generation_id: d0f7664e-340f-425b-acb2-8ece658786c8
+  pristine_commit_hash: 89849799ce6a1d3569da89ad33bce3a2c3135b9a
+  pristine_tree_hash: 9c456dec84b774cf60eb1b94c9aa0f37f646dab6
 features:
   csharp:
     additionalDependencies: 0.1.0
@@ -1534,16 +1534,16 @@ trackedFiles:
     pristine_git_object: d0d2737d7d2796dc3e29de38b1e660b6d6241882
   docs/Models/Components/ThreeDSecureScenarioOutcome.md:
     id: 3a5be2636ea9
-    last_write_checksum: sha1:b9e01be04f062f0453bfe0aa983cfd19dd4251ac
-    pristine_git_object: 69079e85982ec56b3a648b9edfa2fdfe21cabfe2
+    last_write_checksum: sha1:2a8753953c7d6597640efcb953423f67435f077a
+    pristine_git_object: 80ff4a6b4ca0b7fd616bcd2551dc6039a0199972
   docs/Models/Components/ThreeDSecureScenarioOutcomeAuthentication.md:
     id: d649e49d7eea
-    last_write_checksum: sha1:9e93c84b72ce2d2600cf6ed647dfee6279c2316f
-    pristine_git_object: 08dd56797aa9e61d50eb74fdb206804c46b8553c
+    last_write_checksum: sha1:6459604384fe10eae0fc35a13d728f63b6312aed
+    pristine_git_object: 0ab8dd85421d2c7944613f47e77644f0bda47ddc
   docs/Models/Components/ThreeDSecureScenarioOutcomeAuthenticationTransactionStatus.md:
     id: c40c37111e35
-    last_write_checksum: sha1:76375f3c100d81f32219c460c4b6c308063bee14
-    pristine_git_object: 1efb4735c4d400e9068d92bd3726d05c8be22289
+    last_write_checksum: sha1:4703df695a9b0aaac9e3a16eecbb646a6082bd59
+    pristine_git_object: fb4fc2e3224c0802402d14e99438128ec25632e8
   docs/Models/Components/ThreeDSecureScenarioOutcomeResult.md:
     id: 184f5f8f71a7
     last_write_checksum: sha1:3b222c0d3a7650154b3ecb0044dad491f70bd7fa
@@ -2650,8 +2650,8 @@ trackedFiles:
     pristine_git_object: 47e4aae45de7f5d7a69eb67926a50ce82051de38
   src/Gr4vy/Gr4vy.csproj:
     id: 76fb0924ceb4
-    last_write_checksum: sha1:533be7e437666309f40aee95c2c2c289c302b0ba
-    pristine_git_object: 1476ee38140ab70fa05792db3c37b1d8d519ba5a
+    last_write_checksum: sha1:378a731c7a7998a843be42603acaa7b22b9fc9c5
+    pristine_git_object: b1c7f266f9f051d10ad62d05ee8733650a6c6825
   src/Gr4vy/Gr4vySDK.cs:
     id: 78d019c58e3f
     last_write_checksum: sha1:1329745e8de14d5b163d6f9bca08c61bec9ca82c
@@ -4154,16 +4154,16 @@ trackedFiles:
     pristine_git_object: cbe3b13a962313e15651f3dbdc31b300e9a6e280
   src/Gr4vy/Models/Components/ThreeDSecureScenarioOutcome.cs:
     id: f70921570fcf
-    last_write_checksum: sha1:f515ad5358593cdd1b77062bb790613b2176b208
-    pristine_git_object: a4653f23171f035f593a872e5cd2e5c271c4dcf5
+    last_write_checksum: sha1:826ec3082a9d86a7e11075594dbef341bcc7b960
+    pristine_git_object: d3094daa6e070413844b9491881941b84b22f4f2
   src/Gr4vy/Models/Components/ThreeDSecureScenarioOutcomeAuthentication.cs:
     id: 0e38c47576f5
     last_write_checksum: sha1:745cf6a400a5514c5a8d9a39de71390151dd96e8
     pristine_git_object: 5a1f903fa9f1927141adbf7b7986b5672ef050ee
   src/Gr4vy/Models/Components/ThreeDSecureScenarioOutcomeAuthenticationTransactionStatus.cs:
     id: ac8d1eab68e7
-    last_write_checksum: sha1:70c2316b7bfc041b36102022027200ec6a740110
-    pristine_git_object: 76c61b772bd51a1ed9e9d1ea0871548af68ed0fe
+    last_write_checksum: sha1:f9e6bc94b01bea81fd35801fd9af6149c4cc351c
+    pristine_git_object: d2c926ccf261e35e2f913feb85969533316c2bfd
   src/Gr4vy/Models/Components/ThreeDSecureScenarioOutcomeResult.cs:
     id: 77765606b655
     last_write_checksum: sha1:c1fb2a2af8a330470e6651c015335b34a5ca6809
@@ -5090,8 +5090,8 @@ trackedFiles:
     pristine_git_object: a7053ccd58775f2c7ff2f6401ba068fb96871c48
   src/Gr4vy/SDKConfig.cs:
     id: 0e727b36146b
-    last_write_checksum: sha1:5bb02cb2b3452d187addac48f26290801df0f589
-    pristine_git_object: 56269d2b757b5e6b348de8814cd247bfd4790882
+    last_write_checksum: sha1:9868d17867edfe9bb0faf5db86035bab1eb9e864
+    pristine_git_object: 91b93ec05379644afa4dec059a259d6bf3aecc03
   src/Gr4vy/Sessions.cs:
     id: c84a7fed2fbf
     last_write_checksum: sha1:1f2b7e0e8d27eba9688df32b3cc9fa7067b1b7e8
@@ -5130,8 +5130,8 @@ trackedFiles:
     pristine_git_object: 43995931e0ad9691940abd0276c53a38720baf63
   src/Gr4vy/Utils/Constants.cs:
     id: ad1333e279e9
-    last_write_checksum: sha1:c13beb3f54bccc9e70d7f11f2ce1e5dcfadd746c
-    pristine_git_object: 8aaca20f07fe3ff630b56e1b330583dd1e295ed5
+    last_write_checksum: sha1:2067ed424fcf3d8c361a8808dea4fbf0ca1c1f29
+    pristine_git_object: fec0c1a7fedc6150472d1d1eaf6ae3ebb0c08210
   src/Gr4vy/Utils/DecimalStrConverter.cs:
     id: e52059f09f9a
     last_write_checksum: sha1:30c79fed5d459d48e9c6083d5cfe4ee23356478b
@@ -9618,7 +9618,7 @@ examples:
           application/json: {"type": "error", "code": "gateway_timeout", "status": 504, "message": "Request could not be processed"}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: "## Csharp SDK Changes:\n* `Gr4vy.Transactions.Create()`: \n  *  `request.transactionCreate.ConnectionOptions` **Changed**\n* `Gr4vy.Transactions.Update()`: \n  *  `request.transactionUpdate.ConnectionOptions` **Changed**\n* `Gr4vy.PaymentLinks.Create()`: \n  *  `request.paymentLinkCreate.ConnectionOptions` **Changed**\n"
+releaseNotes: "## Csharp SDK Changes:\n* `Gr4vy.ThreeDsScenarios.Create()`: \n  *  `request.threeDSecureScenarioCreate.Outcome.Authentication.TransactionStatus.Enum(i)` **Added**\n  *  `response.outcome.Authentication.TransactionStatus.Enum(i)` **Added**\n* `Gr4vy.ThreeDsScenarios.List()`:  `response.items[].Outcome.Authentication.TransactionStatus.Enum(i)` **Added**\n* `Gr4vy.ThreeDsScenarios.Update()`: \n  *  `request.threeDSecureScenarioUpdate.Outcome.Authentication.TransactionStatus.Enum(i)` **Added**\n  *  `response.outcome.Authentication.TransactionStatus.Enum(i)` **Added**\n"
 generatedFiles:
   - .gitattributes
   - Gr4vy.sln
