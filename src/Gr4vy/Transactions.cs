@@ -236,6 +236,7 @@ namespace Gr4vy
         /// </remarks>
         /// <param name="transactionId">The ID of the transaction.</param>
         /// <param name="merchantAccountId">The ID of the merchant account to use for this request.</param>
+        /// <param name="idempotencyKey">A unique key that identifies this request. Providing this header will make this an idempotent request. We recommend using V4 UUIDs, or another random string with enough entropy to avoid collisions.</param>
         /// <returns>An awaitable task that returns a <see cref="TransactionCancel"/> object when completed.</returns>
         /// <exception cref="ArgumentNullException">The required parameter <paramref name="transactionId"/> is null.</exception>
         /// <exception cref="HttpRequestException">The HTTP request failed due to network issues.</exception>
@@ -253,7 +254,11 @@ namespace Gr4vy
         /// <exception cref="Error502">The server encountered an error. Thrown when the API returns a 502 response.</exception>
         /// <exception cref="Error504">The server encountered an error. Thrown when the API returns a 504 response.</exception>
         /// <exception cref="APIException">Default API Exception. Thrown when the API returns a 4XX or 5XX response.</exception>
-        public  Task<TransactionCancel> CancelAsync(string transactionId, string? merchantAccountId = null);
+        public  Task<TransactionCancel> CancelAsync(
+            string transactionId,
+            string? merchantAccountId = null,
+            string? idempotencyKey = null
+        );
 
         /// <summary>
         /// Sync transaction.
@@ -2741,6 +2746,7 @@ namespace Gr4vy
         /// </remarks>
         /// <param name="transactionId">The ID of the transaction.</param>
         /// <param name="merchantAccountId">The ID of the merchant account to use for this request.</param>
+        /// <param name="idempotencyKey">A unique key that identifies this request. Providing this header will make this an idempotent request. We recommend using V4 UUIDs, or another random string with enough entropy to avoid collisions.</param>
         /// <returns>An awaitable task that returns a <see cref="TransactionCancel"/> object when completed.</returns>
         /// <exception cref="ArgumentNullException">The required parameter <paramref name="transactionId"/> is null.</exception>
         /// <exception cref="HttpRequestException">The HTTP request failed due to network issues.</exception>
@@ -2758,7 +2764,11 @@ namespace Gr4vy
         /// <exception cref="Error502">The server encountered an error. Thrown when the API returns a 502 response.</exception>
         /// <exception cref="Error504">The server encountered an error. Thrown when the API returns a 504 response.</exception>
         /// <exception cref="APIException">Default API Exception. Thrown when the API returns a 4XX or 5XX response.</exception>
-        public async  Task<TransactionCancel> CancelAsync(string transactionId, string? merchantAccountId = null)
+        public async  Task<TransactionCancel> CancelAsync(
+            string transactionId,
+            string? merchantAccountId = null,
+            string? idempotencyKey = null
+        )
         {
             if (transactionId == null) throw new ArgumentNullException(nameof(transactionId));
 
@@ -2766,6 +2776,7 @@ namespace Gr4vy
             {
                 TransactionId = transactionId,
                 MerchantAccountId = merchantAccountId,
+                IdempotencyKey = idempotencyKey,
             };
             request.MerchantAccountId ??= SDKConfiguration.MerchantAccountId;
 
