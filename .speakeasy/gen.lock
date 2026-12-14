@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: dff72156-4bdf-460f-b5b3-0759c9c474fb
 management:
-  docChecksum: 93abb30d81e3522c07d81fdc8dee31c6
+  docChecksum: e0227152bdd9b540cc5178be4f17d259
   docVersion: 1.0.0
   speakeasyVersion: 1.814.3
   generationVersion: 2.973.1
-  releaseVersion: 3.0.5
-  configChecksum: 42e6a0578bd196300846fe0a2743bca0
+  releaseVersion: 3.0.6
+  configChecksum: 91527aa6f9bc5b29f01d90eee4009dc1
   repoURL: https://github.com/gr4vy/gr4vy-csharp.git
   installationURL: https://github.com/gr4vy/gr4vy-csharp
   published: true
 persistentEdits:
-  generation_id: 7c8c68fd-5fa2-45ad-a032-e17369daf819
-  pristine_commit_hash: e910dca61817ae1368bd430941c4ae9f81818088
-  pristine_tree_hash: 2f1a6c1f279ba89e381e234ea24a95c6d9f77344
+  generation_id: d45f1cfb-5695-41cb-b9a8-62605487d539
+  pristine_commit_hash: 1cea96a619a1121585bf01ef34297c57ded5915b
+  pristine_tree_hash: c162563f3cf67b240992fbd33806debaab7ef55c
 features:
   csharp:
     additionalDependencies: 0.1.0
@@ -1842,8 +1842,8 @@ trackedFiles:
     pristine_git_object: c50ea6d350b8bc4eb542f08c09307625e006e0bd
   docs/Models/Requests/CancelTransactionRequest.md:
     id: 8a1e63be7d30
-    last_write_checksum: sha1:20bf21f4a2ecdab682fa87f85ba327560f093203
-    pristine_git_object: 99f07f740de369be3602a65cacafd564dfdc9fbc
+    last_write_checksum: sha1:4f548bf54807dc4385a97dc6ed93a1ab1a0adfb2
+    pristine_git_object: 0b8219f888ca7e07f3dcb6a1e3aefcdfbd567dd9
   docs/Models/Requests/CaptureTransactionRequest.md:
     id: db55d75f1b8b
     last_write_checksum: sha1:cd57d2e1203a818af22a1037bc8f1791a3b9435e
@@ -2562,8 +2562,8 @@ trackedFiles:
     pristine_git_object: f8dcc643cef125730792c484756036cd5f8cb92e
   docs/sdks/transactions/README.md:
     id: 85592abe3c6b
-    last_write_checksum: sha1:dc4a6da482d6d11643eb58ac83c641466897e0ca
-    pristine_git_object: bb3c635c60b5eb89daf81c9cdad91a7b183499f2
+    last_write_checksum: sha1:bb7503cbfc3f8376840a92b178b349a71c153a34
+    pristine_git_object: d4bad855dfe4e07114f12be636f4f6c756e693ed
   docs/sdks/transactionsrefunds/README.md:
     id: c6a0400f5020
     last_write_checksum: sha1:0deb30d284b435d5d247e9909c5eb9f006a10ddd
@@ -2650,8 +2650,8 @@ trackedFiles:
     pristine_git_object: 47e4aae45de7f5d7a69eb67926a50ce82051de38
   src/Gr4vy/Gr4vy.csproj:
     id: 76fb0924ceb4
-    last_write_checksum: sha1:5cd7aff9c94c62301320fb32eb5d794d46faaf3b
-    pristine_git_object: d97aef8db8f3dd6e2802f6251a2627645124fb6c
+    last_write_checksum: sha1:9fdd7b20908e3b5024dd8e153ad2741e571ad563
+    pristine_git_object: 07d6753f646c985d120fc6f646006ae33df65a77
   src/Gr4vy/Gr4vySDK.cs:
     id: 78d019c58e3f
     last_write_checksum: sha1:1329745e8de14d5b163d6f9bca08c61bec9ca82c
@@ -4474,8 +4474,8 @@ trackedFiles:
     pristine_git_object: f97fd98877160333d9a530734d56aff835e2547a
   src/Gr4vy/Models/Requests/CancelTransactionRequest.cs:
     id: 81898f21a0a0
-    last_write_checksum: sha1:cbd21de9ac0d10a976eb0dd5c638067f8515cacf
-    pristine_git_object: 1ec5d71bb6d82cbc343d1aa9cef2c754200a25e6
+    last_write_checksum: sha1:acfd8970b8862def264e6378694ed282f7740fe5
+    pristine_git_object: 4fa08089f92d54901615a11fd49a25f16a0bf4af
   src/Gr4vy/Models/Requests/CaptureTransactionRequest.cs:
     id: 0442b268db93
     last_write_checksum: sha1:6a69f136610c04c52d7c8fd6082dbc4a1ceabd1b
@@ -5090,8 +5090,8 @@ trackedFiles:
     pristine_git_object: a7053ccd58775f2c7ff2f6401ba068fb96871c48
   src/Gr4vy/SDKConfig.cs:
     id: 0e727b36146b
-    last_write_checksum: sha1:0f7bcdc4c27d87f68c44ffdbb0ef714790ddc147
-    pristine_git_object: 70ceb71eae83d23f26d312c083b06bc7b10b8e78
+    last_write_checksum: sha1:dc666f57870ddcd6fa18f875ea084d82c300209e
+    pristine_git_object: de3dfcd3a1e871d1891848466ed77ce1b609a51e
   src/Gr4vy/Sessions.cs:
     id: c84a7fed2fbf
     last_write_checksum: sha1:1f2b7e0e8d27eba9688df32b3cc9fa7067b1b7e8
@@ -5114,8 +5114,8 @@ trackedFiles:
     pristine_git_object: 0bc0bed4aa6e2b99a18a20e0f20a4901d02413d9
   src/Gr4vy/Transactions.cs:
     id: a7261e823018
-    last_write_checksum: sha1:aac7f92657cfd6e38d71ee92f17e2fe9240695eb
-    pristine_git_object: 67bdc73b7e387d6240ac82c9ceb4c6f0c1fe6ced
+    last_write_checksum: sha1:17621df06a77ce1619c3f268a202d6c1d1d472dc
+    pristine_git_object: 9966378b3a8e110e5d4e876d17e70c0f95df8204
   src/Gr4vy/TransactionsRefunds.cs:
     id: 6c2e8b0bb9b8
     last_write_checksum: sha1:472d0266575faddb68e95d26cc7844e6320a2a8e
@@ -5130,8 +5130,8 @@ trackedFiles:
     pristine_git_object: 43995931e0ad9691940abd0276c53a38720baf63
   src/Gr4vy/Utils/Constants.cs:
     id: ad1333e279e9
-    last_write_checksum: sha1:0156d0f47f6c6d70044d2651d68ca5edf30ac60d
-    pristine_git_object: b103c0483c2daa08881b0fe2ff281943510f5d18
+    last_write_checksum: sha1:3d65be702539f5acf57b960a40a6ce1258588013
+    pristine_git_object: 9c67fb2a45dbffa286cf30c066e781e8ed5c1b53
   src/Gr4vy/Utils/DecimalStrConverter.cs:
     id: e52059f09f9a
     last_write_checksum: sha1:30c79fed5d459d48e9c6083d5cfe4ee23356478b
@@ -9618,6 +9618,9 @@ examples:
           application/json: {"type": "error", "code": "gateway_timeout", "status": 504, "message": "Request could not be processed"}
 examplesVersion: 1.0.2
 generatedTests: {}
+releaseNotes: |
+  ## Csharp SDK Changes:
+  * `Gr4vy.Transactions.Cancel()`:  `request.idempotencyKey` **Added**
 generatedFiles:
   - .gitattributes
   - Gr4vy.sln
