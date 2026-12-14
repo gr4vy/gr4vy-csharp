@@ -12,6 +12,7 @@ namespace Gr4vy.Models.Components
     using Gr4vy.Models.Components;
     using Gr4vy.Utils;
     using Newtonsoft.Json;
+    using System.Collections.Generic;
 
     public class TransactionConnectionOptions
     {
@@ -175,6 +176,27 @@ namespace Gr4vy.Models.Components
         [JsonProperty("chaseorbital-card", Required = Newtonsoft.Json.Required.Default, NullValueHandling = NullValueHandling.Include)]
         public OptionalNullable<ChaseOptions?> ChaseorbitalCard { get; set; }
         public bool ShouldSerializeChaseorbitalCard() => ChaseorbitalCard.IsSet;
+
+        /// <summary>
+        /// Custom options to be passed to the `custom-custom_push` connector.
+        /// </summary>
+        [JsonProperty("custom-custom_push", Required = Newtonsoft.Json.Required.Default, NullValueHandling = NullValueHandling.Include)]
+        public OptionalNullable<Dictionary<string, object>?> CustomCustomPush { get; set; }
+        public bool ShouldSerializeCustomCustomPush() => CustomCustomPush.IsSet;
+
+        /// <summary>
+        /// Custom options to be passed to the `custom-custom_redirect` connector.
+        /// </summary>
+        [JsonProperty("custom-custom_redirect", Required = Newtonsoft.Json.Required.Default, NullValueHandling = NullValueHandling.Include)]
+        public OptionalNullable<Dictionary<string, object>?> CustomCustomRedirect { get; set; }
+        public bool ShouldSerializeCustomCustomRedirect() => CustomCustomRedirect.IsSet;
+
+        /// <summary>
+        /// Custom options to be passed to the `custom-custom_tokenize` connector.
+        /// </summary>
+        [JsonProperty("custom-custom_tokenize", Required = Newtonsoft.Json.Required.Default, NullValueHandling = NullValueHandling.Include)]
+        public OptionalNullable<Dictionary<string, object>?> CustomCustomTokenize { get; set; }
+        public bool ShouldSerializeCustomCustomTokenize() => CustomCustomTokenize.IsSet;
 
         /// <summary>
         /// Custom options to be passed to the `cybersource-anti-fraud` connector.
