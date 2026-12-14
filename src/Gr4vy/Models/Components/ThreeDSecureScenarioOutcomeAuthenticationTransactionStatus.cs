@@ -28,6 +28,7 @@ namespace Gr4vy.Models.Components
         public static readonly ThreeDSecureScenarioOutcomeAuthenticationTransactionStatus R = new ThreeDSecureScenarioOutcomeAuthenticationTransactionStatus("R");
         public static readonly ThreeDSecureScenarioOutcomeAuthenticationTransactionStatus U = new ThreeDSecureScenarioOutcomeAuthenticationTransactionStatus("U");
         public static readonly ThreeDSecureScenarioOutcomeAuthenticationTransactionStatus C = new ThreeDSecureScenarioOutcomeAuthenticationTransactionStatus("C");
+        public static readonly ThreeDSecureScenarioOutcomeAuthenticationTransactionStatus I = new ThreeDSecureScenarioOutcomeAuthenticationTransactionStatus("I");
         public static readonly ThreeDSecureScenarioOutcomeAuthenticationTransactionStatus Timeout = new ThreeDSecureScenarioOutcomeAuthenticationTransactionStatus("timeout");
 
         private static readonly Dictionary <string, ThreeDSecureScenarioOutcomeAuthenticationTransactionStatus> _knownValues =
@@ -39,6 +40,7 @@ namespace Gr4vy.Models.Components
                 ["R"] = R,
                 ["U"] = U,
                 ["C"] = C,
+                ["I"] = I,
                 ["timeout"] = Timeout
             };
 

@@ -26,7 +26,7 @@ namespace Gr4vy.Models.Components
         public ThreeDSecureScenarioOutcomeAuthentication Authentication { get; set; } = new();
 
         /// <summary>
-        /// 3DS result value. Required if authentication status is "C".
+        /// 3DS result value. Required if authentication status is "C", ignored otherwise.
         /// </summary>
         [JsonProperty("result", Required = Newtonsoft.Json.Required.Default, NullValueHandling = NullValueHandling.Include)]
         public OptionalNullable<ThreeDSecureScenarioOutcomeResult?> Result { get; set; }
