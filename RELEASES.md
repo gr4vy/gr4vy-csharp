@@ -2869,3 +2869,13 @@ Based on:
 - [csharp v3.0.6] .
 ### Releases
 - [NuGet v3.0.6] https://www.nuget.org/packages/Gr4vy/3.0.6 - .
+
+## 2026-12-14 12:25:21
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.814.3 (2.973.1) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [csharp v3.0.7] .
+### Releases
+- [NuGet v3.0.7] https://www.nuget.org/packages/Gr4vy/3.0.7 - .
