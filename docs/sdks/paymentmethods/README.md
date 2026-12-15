@@ -90,7 +90,7 @@ var sdk = new Gr4vySDK(
     bearerAuth: "<YOUR_BEARER_TOKEN_HERE>"
 );
 
-var res = await sdk.PaymentMethods.CreateAsync(requestBody: Body.CreateCheckoutSessionPaymentMethodCreate(
+var res = await sdk.PaymentMethods.CreateAsync(requestBody: CreatePaymentMethodBody.CreateCheckoutSessionPaymentMethodCreate(
     new CheckoutSessionPaymentMethodCreate() {
         Id = "4137b1cf-39ac-42a8-bad6-1c680d5dab6b",
     }
@@ -101,10 +101,10 @@ var res = await sdk.PaymentMethods.CreateAsync(requestBody: Body.CreateCheckoutS
 
 ### Parameters
 
-| Parameter                                               | Type                                                    | Required                                                | Description                                             | Example                                                 |
-| ------------------------------------------------------- | ------------------------------------------------------- | ------------------------------------------------------- | ------------------------------------------------------- | ------------------------------------------------------- |
-| `RequestBody`                                           | [Body](../../Models/Requests/Body.md)                   | :heavy_check_mark:                                      | N/A                                                     |                                                         |
-| `MerchantAccountId`                                     | *string*                                                | :heavy_minus_sign:                                      | The ID of the merchant account to use for this request. | default                                                 |
+| Parameter                                                                   | Type                                                                        | Required                                                                    | Description                                                                 | Example                                                                     |
+| --------------------------------------------------------------------------- | --------------------------------------------------------------------------- | --------------------------------------------------------------------------- | --------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
+| `RequestBody`                                                               | [CreatePaymentMethodBody](../../Models/Requests/CreatePaymentMethodBody.md) | :heavy_check_mark:                                                          | N/A                                                                         |                                                                             |
+| `MerchantAccountId`                                                         | *string*                                                                    | :heavy_minus_sign:                                                          | The ID of the merchant account to use for this request.                     | default                                                                     |
 
 ### Response
 
