@@ -5,15 +5,15 @@ management:
   docVersion: 1.0.0
   speakeasyVersion: 1.814.4
   generationVersion: 2.973.3
-  releaseVersion: 3.0.9
-  configChecksum: 6bbb5c442aa8cec7c1a18199f8ac535d
+  releaseVersion: 3.1.0
+  configChecksum: ae750d0ed0a4bb6b947c86694363dd22
   repoURL: https://github.com/gr4vy/gr4vy-csharp.git
   installationURL: https://github.com/gr4vy/gr4vy-csharp
   published: true
 persistentEdits:
-  generation_id: 1feee184-2ce8-4625-940e-0707303e72b3
-  pristine_commit_hash: 0969e26a6038157cd1289e871841ced2846aeebd
-  pristine_tree_hash: a971e00d8d72e133db11565726ee005f968a0e01
+  generation_id: d04bf1ee-ca93-48fc-9355-6d6ffcbc5b25
+  pristine_commit_hash: 294770c8b9a62d7416457072b3e638341a714420
+  pristine_tree_hash: 46d3e112d7762ada0fe4184d424a69ea8e15df92
 features:
   csharp:
     additionalDependencies: 0.1.0
@@ -2678,8 +2678,8 @@ trackedFiles:
     pristine_git_object: 47e4aae45de7f5d7a69eb67926a50ce82051de38
   src/Gr4vy/Gr4vy.csproj:
     id: 76fb0924ceb4
-    last_write_checksum: sha1:e09631fba72724603bb503e50910c7d02943eef4
-    pristine_git_object: 897f8ee8f61e5c52adb413e05bdc4a6478ad723d
+    last_write_checksum: sha1:616026a5b32ec1b2b7413b493f0ffc337c2c22d1
+    pristine_git_object: 5c817286070f829c710cd8933be2b525d7211881
   src/Gr4vy/Gr4vySDK.cs:
     id: 78d019c58e3f
     last_write_checksum: sha1:1329745e8de14d5b163d6f9bca08c61bec9ca82c
@@ -5146,8 +5146,8 @@ trackedFiles:
     pristine_git_object: a7053ccd58775f2c7ff2f6401ba068fb96871c48
   src/Gr4vy/SDKConfig.cs:
     id: 0e727b36146b
-    last_write_checksum: sha1:c2da49f3e352a9b0d875a1b732fc3080fae68194
-    pristine_git_object: d84b39200972ab3753dad9ca9557e9507418ded4
+    last_write_checksum: sha1:bf64c24eb8af9b87ae30dd522fae17476c40ce86
+    pristine_git_object: 55413ec77dab7e84b23a145a1fb4dbf6735ea4fb
   src/Gr4vy/Sessions.cs:
     id: c84a7fed2fbf
     last_write_checksum: sha1:1f2b7e0e8d27eba9688df32b3cc9fa7067b1b7e8
@@ -5186,8 +5186,8 @@ trackedFiles:
     pristine_git_object: 43995931e0ad9691940abd0276c53a38720baf63
   src/Gr4vy/Utils/Constants.cs:
     id: ad1333e279e9
-    last_write_checksum: sha1:39e0e084d94e6b646b8563caf889f2486e68d18b
-    pristine_git_object: 7e91e8f9cb65ce18b60960565ed82faa32aa93cf
+    last_write_checksum: sha1:5536bee1e2ed126b118870b5106afb850cb479f2
+    pristine_git_object: 2b09747bb8f92532e349130365ac7073e35c455b
   src/Gr4vy/Utils/DecimalStrConverter.cs:
     id: e52059f09f9a
     last_write_checksum: sha1:30c79fed5d459d48e9c6083d5cfe4ee23356478b
@@ -9709,6 +9709,9 @@ examples:
 examplesVersion: 1.0.2
 generatedTests: {}
 releaseNotes: |
+  ## Breaking changes:
+  * `Gr4vy.Models.Requests.Body` is renamed to `CreatePaymentMethodBody`, and `BodyType` to `CreatePaymentMethodBodyType`. Update the name where you call `Gr4vy.PaymentMethods.CreateAsync()`.
+
   ## Csharp SDK Changes:
   * `Gr4vy.MerchantAccounts.NetworkTokenEnrollments.Create()`: **Added**
 generatedFiles:

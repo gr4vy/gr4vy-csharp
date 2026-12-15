@@ -2896,6 +2896,6 @@ Based on:
 - OpenAPI Doc  
 - Speakeasy CLI 1.814.4 (2.973.3) https://github.com/speakeasy-api/speakeasy
 ### Generated
-- [csharp v3.0.9] .
+- [csharp v3.1.0] .
 ### Releases
-- [NuGet v3.0.9] https://www.nuget.org/packages/Gr4vy/3.0.9 - .
+- [NuGet v3.1.0] https://www.nuget.org/packages/Gr4vy/3.1.0 - .
