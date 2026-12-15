@@ -202,7 +202,7 @@ namespace Gr4vy.Tests
         public async Task HandleStoredPaymentMethod()
         {
             // Create a card payment method
-            var request = Body.CreateCardPaymentMethodCreate(
+            var request = CreatePaymentMethodBody.CreateCardPaymentMethodCreate(
                 new CardPaymentMethodCreate
                 {
                     Number = "4111111111111111",

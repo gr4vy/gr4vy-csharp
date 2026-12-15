@@ -43,7 +43,7 @@ namespace Gr4vy.Tests.Flows
 
             // 2. Store a card payment method against the buyer
             var pm = await Client.PaymentMethods.CreateAsync(
-                Body.CreateCardPaymentMethodCreate(
+                CreatePaymentMethodBody.CreateCardPaymentMethodCreate(
                     new CardPaymentMethodCreate
                     {
                         Number = Fixtures.ApprovingCardNumber,
