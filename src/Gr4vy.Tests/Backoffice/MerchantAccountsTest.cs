@@ -50,19 +50,21 @@ namespace Gr4vy.Tests.Backoffice
         }
 
         /// <summary>
-        /// Create sends an http:// website, which the API rejects before it
-        /// contacts the card scheme, so the test never enrolls a merchant.
+        /// The feature is off in the sandbox, so these answer 403. Create sends an
+        /// http:// website, so the test never enrolls a merchant if it is turned on.
         /// </summary>
         [Test]
         public async Task NetworkTokenEnrollments_AreReached()
         {
             var enrollments = Client.MerchantAccounts.NetworkTokenEnrollments;
 
-            var list = await enrollments.ListAsync(
-                new ListNetworkTokenEnrollmentsRequest { MerchantAccountId = _m.MerchantAccountId }
+            await Reach.ReachesAsync(
+                () =>
+                    enrollments.ListAsync(
+                        new ListNetworkTokenEnrollmentsRequest { MerchantAccountId = _m.MerchantAccountId }
+                    ),
+                "network-token-enrollments.list"
             );
-            Assert.That(list.Result, Is.Not.Null);
-
             await Reach.ReachesAsync(
                 () =>
                     enrollments.CreateAsync(
