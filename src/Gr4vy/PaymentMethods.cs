@@ -87,7 +87,7 @@ namespace Gr4vy
         /// <exception cref="Error502">The server encountered an error. Thrown when the API returns a 502 response.</exception>
         /// <exception cref="Error504">The server encountered an error. Thrown when the API returns a 504 response.</exception>
         /// <exception cref="APIException">Default API Exception. Thrown when the API returns a 4XX or 5XX response.</exception>
-        public  Task<PaymentMethod> CreateAsync(Body requestBody, string? merchantAccountId = null);
+        public  Task<PaymentMethod> CreateAsync(CreatePaymentMethodBody requestBody, string? merchantAccountId = null);
 
         /// <summary>
         /// Get payment method.
@@ -705,7 +705,10 @@ namespace Gr4vy
         /// <exception cref="Error502">The server encountered an error. Thrown when the API returns a 502 response.</exception>
         /// <exception cref="Error504">The server encountered an error. Thrown when the API returns a 504 response.</exception>
         /// <exception cref="APIException">Default API Exception. Thrown when the API returns a 4XX or 5XX response.</exception>
-        public async  Task<PaymentMethod> CreateAsync(Body requestBody, string? merchantAccountId = null)
+        public async  Task<PaymentMethod> CreateAsync(
+            CreatePaymentMethodBody requestBody,
+            string? merchantAccountId = null
+        )
         {
             if (requestBody == null) throw new ArgumentNullException(nameof(requestBody));
 

@@ -18,29 +18,29 @@ namespace Gr4vy.Models.Requests
     using System.Numerics;
     using System.Reflection;
 
-    public class BodyType
+    public class CreatePaymentMethodBodyType
     {
-        private BodyType(string value) { Value = value; }
+        private CreatePaymentMethodBodyType(string value) { Value = value; }
 
         public string Value { get; private set; }
 
-        public static BodyType CardPaymentMethodCreate { get { return new BodyType("CardPaymentMethodCreate"); } }
+        public static CreatePaymentMethodBodyType CardPaymentMethodCreate { get { return new CreatePaymentMethodBodyType("CardPaymentMethodCreate"); } }
 
-        public static BodyType RedirectPaymentMethodCreate { get { return new BodyType("RedirectPaymentMethodCreate"); } }
+        public static CreatePaymentMethodBodyType RedirectPaymentMethodCreate { get { return new CreatePaymentMethodBodyType("RedirectPaymentMethodCreate"); } }
 
-        public static BodyType CheckoutSessionPaymentMethodCreate { get { return new BodyType("CheckoutSessionPaymentMethodCreate"); } }
+        public static CreatePaymentMethodBodyType CheckoutSessionPaymentMethodCreate { get { return new CreatePaymentMethodBodyType("CheckoutSessionPaymentMethodCreate"); } }
 
-        public static BodyType PlaidPaymentMethodCreate { get { return new BodyType("PlaidPaymentMethodCreate"); } }
+        public static CreatePaymentMethodBodyType PlaidPaymentMethodCreate { get { return new CreatePaymentMethodBodyType("PlaidPaymentMethodCreate"); } }
 
-        public static BodyType ACHBankPaymentMethodCreate { get { return new BodyType("ACHBankPaymentMethodCreate"); } }
+        public static CreatePaymentMethodBodyType ACHBankPaymentMethodCreate { get { return new CreatePaymentMethodBodyType("ACHBankPaymentMethodCreate"); } }
 
-        public static BodyType BACSBankPaymentMethodCreate { get { return new BodyType("BACSBankPaymentMethodCreate"); } }
+        public static CreatePaymentMethodBodyType BACSBankPaymentMethodCreate { get { return new CreatePaymentMethodBodyType("BACSBankPaymentMethodCreate"); } }
 
-        public static BodyType SEPABankPaymentMethodCreate { get { return new BodyType("SEPABankPaymentMethodCreate"); } }
+        public static CreatePaymentMethodBodyType SEPABankPaymentMethodCreate { get { return new CreatePaymentMethodBodyType("SEPABankPaymentMethodCreate"); } }
 
         public override string ToString() { return Value; }
-        public static implicit operator String(BodyType v) { return v.Value; }
-        public static BodyType FromString(string v) {
+        public static implicit operator String(CreatePaymentMethodBodyType v) { return v.Value; }
+        public static CreatePaymentMethodBodyType FromString(string v) {
             switch(v) {
                 case "CardPaymentMethodCreate": return CardPaymentMethodCreate;
                 case "RedirectPaymentMethodCreate": return RedirectPaymentMethodCreate;
@@ -49,7 +49,7 @@ namespace Gr4vy.Models.Requests
                 case "ACHBankPaymentMethodCreate": return ACHBankPaymentMethodCreate;
                 case "BACSBankPaymentMethodCreate": return BACSBankPaymentMethodCreate;
                 case "SEPABankPaymentMethodCreate": return SEPABankPaymentMethodCreate;
-                default: throw new ArgumentException("Invalid value for BodyType");
+                default: throw new ArgumentException("Invalid value for CreatePaymentMethodBodyType");
             }
         }
         public override bool Equals(object? obj)
@@ -58,7 +58,7 @@ namespace Gr4vy.Models.Requests
             {
                 return false;
             }
-            return Value.Equals(((BodyType)obj).Value);
+            return Value.Equals(((CreatePaymentMethodBodyType)obj).Value);
         }
 
         public override int GetHashCode()
@@ -67,10 +67,10 @@ namespace Gr4vy.Models.Requests
         }
     }
 
-    [JsonConverter(typeof(Body.BodyConverter))]
-    public class Body
+    [JsonConverter(typeof(CreatePaymentMethodBody.CreatePaymentMethodBodyConverter))]
+    public class CreatePaymentMethodBody
     {
-        public Body(BodyType type)
+        public CreatePaymentMethodBody(CreatePaymentMethodBodyType type)
         {
             Type = type;
         }
@@ -96,67 +96,67 @@ namespace Gr4vy.Models.Requests
         [SpeakeasyMetadata("form:explode=true")]
         public SEPABankPaymentMethodCreate? SEPABankPaymentMethodCreate { get; set; }
 
-        public BodyType Type { get; set; }
-        public static Body CreateCardPaymentMethodCreate(CardPaymentMethodCreate cardPaymentMethodCreate)
+        public CreatePaymentMethodBodyType Type { get; set; }
+        public static CreatePaymentMethodBody CreateCardPaymentMethodCreate(CardPaymentMethodCreate cardPaymentMethodCreate)
         {
-            BodyType typ = BodyType.CardPaymentMethodCreate;
+            CreatePaymentMethodBodyType typ = CreatePaymentMethodBodyType.CardPaymentMethodCreate;
 
-            Body res = new Body(typ);
+            CreatePaymentMethodBody res = new CreatePaymentMethodBody(typ);
             res.CardPaymentMethodCreate = cardPaymentMethodCreate;
             return res;
         }
-        public static Body CreateRedirectPaymentMethodCreate(RedirectPaymentMethodCreate redirectPaymentMethodCreate)
+        public static CreatePaymentMethodBody CreateRedirectPaymentMethodCreate(RedirectPaymentMethodCreate redirectPaymentMethodCreate)
         {
-            BodyType typ = BodyType.RedirectPaymentMethodCreate;
+            CreatePaymentMethodBodyType typ = CreatePaymentMethodBodyType.RedirectPaymentMethodCreate;
 
-            Body res = new Body(typ);
+            CreatePaymentMethodBody res = new CreatePaymentMethodBody(typ);
             res.RedirectPaymentMethodCreate = redirectPaymentMethodCreate;
             return res;
         }
-        public static Body CreateCheckoutSessionPaymentMethodCreate(CheckoutSessionPaymentMethodCreate checkoutSessionPaymentMethodCreate)
+        public static CreatePaymentMethodBody CreateCheckoutSessionPaymentMethodCreate(CheckoutSessionPaymentMethodCreate checkoutSessionPaymentMethodCreate)
         {
-            BodyType typ = BodyType.CheckoutSessionPaymentMethodCreate;
+            CreatePaymentMethodBodyType typ = CreatePaymentMethodBodyType.CheckoutSessionPaymentMethodCreate;
 
-            Body res = new Body(typ);
+            CreatePaymentMethodBody res = new CreatePaymentMethodBody(typ);
             res.CheckoutSessionPaymentMethodCreate = checkoutSessionPaymentMethodCreate;
             return res;
         }
-        public static Body CreatePlaidPaymentMethodCreate(PlaidPaymentMethodCreate plaidPaymentMethodCreate)
+        public static CreatePaymentMethodBody CreatePlaidPaymentMethodCreate(PlaidPaymentMethodCreate plaidPaymentMethodCreate)
         {
-            BodyType typ = BodyType.PlaidPaymentMethodCreate;
+            CreatePaymentMethodBodyType typ = CreatePaymentMethodBodyType.PlaidPaymentMethodCreate;
 
-            Body res = new Body(typ);
+            CreatePaymentMethodBody res = new CreatePaymentMethodBody(typ);
             res.PlaidPaymentMethodCreate = plaidPaymentMethodCreate;
             return res;
         }
-        public static Body CreateACHBankPaymentMethodCreate(ACHBankPaymentMethodCreate achBankPaymentMethodCreate)
+        public static CreatePaymentMethodBody CreateACHBankPaymentMethodCreate(ACHBankPaymentMethodCreate achBankPaymentMethodCreate)
         {
-            BodyType typ = BodyType.ACHBankPaymentMethodCreate;
+            CreatePaymentMethodBodyType typ = CreatePaymentMethodBodyType.ACHBankPaymentMethodCreate;
 
-            Body res = new Body(typ);
+            CreatePaymentMethodBody res = new CreatePaymentMethodBody(typ);
             res.ACHBankPaymentMethodCreate = achBankPaymentMethodCreate;
             return res;
         }
-        public static Body CreateBACSBankPaymentMethodCreate(BACSBankPaymentMethodCreate bacsBankPaymentMethodCreate)
+        public static CreatePaymentMethodBody CreateBACSBankPaymentMethodCreate(BACSBankPaymentMethodCreate bacsBankPaymentMethodCreate)
         {
-            BodyType typ = BodyType.BACSBankPaymentMethodCreate;
+            CreatePaymentMethodBodyType typ = CreatePaymentMethodBodyType.BACSBankPaymentMethodCreate;
 
-            Body res = new Body(typ);
+            CreatePaymentMethodBody res = new CreatePaymentMethodBody(typ);
             res.BACSBankPaymentMethodCreate = bacsBankPaymentMethodCreate;
             return res;
         }
-        public static Body CreateSEPABankPaymentMethodCreate(SEPABankPaymentMethodCreate sepaBankPaymentMethodCreate)
+        public static CreatePaymentMethodBody CreateSEPABankPaymentMethodCreate(SEPABankPaymentMethodCreate sepaBankPaymentMethodCreate)
         {
-            BodyType typ = BodyType.SEPABankPaymentMethodCreate;
+            CreatePaymentMethodBodyType typ = CreatePaymentMethodBodyType.SEPABankPaymentMethodCreate;
 
-            Body res = new Body(typ);
+            CreatePaymentMethodBody res = new CreatePaymentMethodBody(typ);
             res.SEPABankPaymentMethodCreate = sepaBankPaymentMethodCreate;
             return res;
         }
 
-        public class BodyConverter : JsonConverter
+        public class CreatePaymentMethodBodyConverter : JsonConverter
         {
-            public override bool CanConvert(System.Type objectType) => objectType == typeof(Body);
+            public override bool CanConvert(System.Type objectType) => objectType == typeof(CreatePaymentMethodBody);
 
             public override bool CanRead => true;
 
@@ -172,14 +172,14 @@ namespace Gr4vy.Models.Requests
 
                 try
                 {
-                    return new Body(BodyType.CheckoutSessionPaymentMethodCreate)
+                    return new CreatePaymentMethodBody(CreatePaymentMethodBodyType.CheckoutSessionPaymentMethodCreate)
                     {
                         CheckoutSessionPaymentMethodCreate = ResponseBodyDeserializer.DeserializeUndiscriminatedUnionMember<CheckoutSessionPaymentMethodCreate>(json)
                     };
                 }
                 catch (ResponseBodyDeserializer.MissingMemberException)
                 {
-                    fallbackCandidates.Add((typeof(CheckoutSessionPaymentMethodCreate), new Body(BodyType.CheckoutSessionPaymentMethodCreate), "CheckoutSessionPaymentMethodCreate"));
+                    fallbackCandidates.Add((typeof(CheckoutSessionPaymentMethodCreate), new CreatePaymentMethodBody(CreatePaymentMethodBodyType.CheckoutSessionPaymentMethodCreate), "CheckoutSessionPaymentMethodCreate"));
                 }
                 catch (ResponseBodyDeserializer.DeserializationException)
                 {
@@ -192,14 +192,14 @@ namespace Gr4vy.Models.Requests
 
                 try
                 {
-                    return new Body(BodyType.RedirectPaymentMethodCreate)
+                    return new CreatePaymentMethodBody(CreatePaymentMethodBodyType.RedirectPaymentMethodCreate)
                     {
                         RedirectPaymentMethodCreate = ResponseBodyDeserializer.DeserializeUndiscriminatedUnionMember<RedirectPaymentMethodCreate>(json)
                     };
                 }
                 catch (ResponseBodyDeserializer.MissingMemberException)
                 {
-                    fallbackCandidates.Add((typeof(RedirectPaymentMethodCreate), new Body(BodyType.RedirectPaymentMethodCreate), "RedirectPaymentMethodCreate"));
+                    fallbackCandidates.Add((typeof(RedirectPaymentMethodCreate), new CreatePaymentMethodBody(CreatePaymentMethodBodyType.RedirectPaymentMethodCreate), "RedirectPaymentMethodCreate"));
                 }
                 catch (ResponseBodyDeserializer.DeserializationException)
                 {
@@ -212,14 +212,14 @@ namespace Gr4vy.Models.Requests
 
                 try
                 {
-                    return new Body(BodyType.PlaidPaymentMethodCreate)
+                    return new CreatePaymentMethodBody(CreatePaymentMethodBodyType.PlaidPaymentMethodCreate)
                     {
                         PlaidPaymentMethodCreate = ResponseBodyDeserializer.DeserializeUndiscriminatedUnionMember<PlaidPaymentMethodCreate>(json)
                     };
                 }
                 catch (ResponseBodyDeserializer.MissingMemberException)
                 {
-                    fallbackCandidates.Add((typeof(PlaidPaymentMethodCreate), new Body(BodyType.PlaidPaymentMethodCreate), "PlaidPaymentMethodCreate"));
+                    fallbackCandidates.Add((typeof(PlaidPaymentMethodCreate), new CreatePaymentMethodBody(CreatePaymentMethodBodyType.PlaidPaymentMethodCreate), "PlaidPaymentMethodCreate"));
                 }
                 catch (ResponseBodyDeserializer.DeserializationException)
                 {
@@ -232,14 +232,14 @@ namespace Gr4vy.Models.Requests
 
                 try
                 {
-                    return new Body(BodyType.BACSBankPaymentMethodCreate)
+                    return new CreatePaymentMethodBody(CreatePaymentMethodBodyType.BACSBankPaymentMethodCreate)
                     {
                         BACSBankPaymentMethodCreate = ResponseBodyDeserializer.DeserializeUndiscriminatedUnionMember<BACSBankPaymentMethodCreate>(json)
                     };
                 }
                 catch (ResponseBodyDeserializer.MissingMemberException)
                 {
-                    fallbackCandidates.Add((typeof(BACSBankPaymentMethodCreate), new Body(BodyType.BACSBankPaymentMethodCreate), "BACSBankPaymentMethodCreate"));
+                    fallbackCandidates.Add((typeof(BACSBankPaymentMethodCreate), new CreatePaymentMethodBody(CreatePaymentMethodBodyType.BACSBankPaymentMethodCreate), "BACSBankPaymentMethodCreate"));
                 }
                 catch (ResponseBodyDeserializer.DeserializationException)
                 {
@@ -252,14 +252,14 @@ namespace Gr4vy.Models.Requests
 
                 try
                 {
-                    return new Body(BodyType.SEPABankPaymentMethodCreate)
+                    return new CreatePaymentMethodBody(CreatePaymentMethodBodyType.SEPABankPaymentMethodCreate)
                     {
                         SEPABankPaymentMethodCreate = ResponseBodyDeserializer.DeserializeUndiscriminatedUnionMember<SEPABankPaymentMethodCreate>(json)
                     };
                 }
                 catch (ResponseBodyDeserializer.MissingMemberException)
                 {
-                    fallbackCandidates.Add((typeof(SEPABankPaymentMethodCreate), new Body(BodyType.SEPABankPaymentMethodCreate), "SEPABankPaymentMethodCreate"));
+                    fallbackCandidates.Add((typeof(SEPABankPaymentMethodCreate), new CreatePaymentMethodBody(CreatePaymentMethodBodyType.SEPABankPaymentMethodCreate), "SEPABankPaymentMethodCreate"));
                 }
                 catch (ResponseBodyDeserializer.DeserializationException)
                 {
@@ -272,14 +272,14 @@ namespace Gr4vy.Models.Requests
 
                 try
                 {
-                    return new Body(BodyType.CardPaymentMethodCreate)
+                    return new CreatePaymentMethodBody(CreatePaymentMethodBodyType.CardPaymentMethodCreate)
                     {
                         CardPaymentMethodCreate = ResponseBodyDeserializer.DeserializeUndiscriminatedUnionMember<CardPaymentMethodCreate>(json)
                     };
                 }
                 catch (ResponseBodyDeserializer.MissingMemberException)
                 {
-                    fallbackCandidates.Add((typeof(CardPaymentMethodCreate), new Body(BodyType.CardPaymentMethodCreate), "CardPaymentMethodCreate"));
+                    fallbackCandidates.Add((typeof(CardPaymentMethodCreate), new CreatePaymentMethodBody(CreatePaymentMethodBodyType.CardPaymentMethodCreate), "CardPaymentMethodCreate"));
                 }
                 catch (ResponseBodyDeserializer.DeserializationException)
                 {
@@ -292,14 +292,14 @@ namespace Gr4vy.Models.Requests
 
                 try
                 {
-                    return new Body(BodyType.ACHBankPaymentMethodCreate)
+                    return new CreatePaymentMethodBody(CreatePaymentMethodBodyType.ACHBankPaymentMethodCreate)
                     {
                         ACHBankPaymentMethodCreate = ResponseBodyDeserializer.DeserializeUndiscriminatedUnionMember<ACHBankPaymentMethodCreate>(json)
                     };
                 }
                 catch (ResponseBodyDeserializer.MissingMemberException)
                 {
-                    fallbackCandidates.Add((typeof(ACHBankPaymentMethodCreate), new Body(BodyType.ACHBankPaymentMethodCreate), "ACHBankPaymentMethodCreate"));
+                    fallbackCandidates.Add((typeof(ACHBankPaymentMethodCreate), new CreatePaymentMethodBody(CreatePaymentMethodBodyType.ACHBankPaymentMethodCreate), "ACHBankPaymentMethodCreate"));
                 }
                 catch (ResponseBodyDeserializer.DeserializationException)
                 {
@@ -340,7 +340,7 @@ namespace Gr4vy.Models.Requests
                     throw new InvalidOperationException("Unexpected null JSON value.");
                 }
 
-                Body res = (Body)value;
+                CreatePaymentMethodBody res = (CreatePaymentMethodBody)value;
 
                 if (res.CardPaymentMethodCreate != null)
                 {

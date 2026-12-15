@@ -22,6 +22,6 @@ namespace Gr4vy.Models.Requests
         public string? MerchantAccountId { get; set; }
 
         [SpeakeasyMetadata("request:mediaType=application/json")]
-        public Body RequestBody { get; set; } = default!;
+        public CreatePaymentMethodBody RequestBody { get; set; } = default!;
     }
 }

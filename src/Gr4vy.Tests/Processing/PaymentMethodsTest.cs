@@ -26,7 +26,7 @@ namespace Gr4vy.Tests.Processing
 
         private Task<PaymentMethod> StoreCardAsync() =>
             Client.PaymentMethods.CreateAsync(
-                Body.CreateCardPaymentMethodCreate(
+                CreatePaymentMethodBody.CreateCardPaymentMethodCreate(
                     new CardPaymentMethodCreate
                     {
                         Number = Fixtures.ApprovingCardNumber,
