@@ -73,7 +73,7 @@ namespace Gr4vy
                 }},
             };
             MerchantAccountId = null;
-            UserAgent = "speakeasy-sdk/csharp 3.1.0 2.973.3 1.0.0 Gr4vy";
+            UserAgent = "speakeasy-sdk/csharp 3.1.1 2.973.3 1.0.0 Gr4vy";
             SecuritySource = null;
             Hooks = new SDKHooks();
             RetryConfig = null;

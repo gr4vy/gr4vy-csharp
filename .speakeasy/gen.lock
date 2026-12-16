@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: dff72156-4bdf-460f-b5b3-0759c9c474fb
 management:
-  docChecksum: eff0b4cf957ce3d2de0136b28bd542cd
+  docChecksum: e93dfea13314a7e5b7ba1aa8f6b0e103
   docVersion: 1.0.0
   speakeasyVersion: 1.814.4
   generationVersion: 2.973.3
-  releaseVersion: 3.1.0
-  configChecksum: ae750d0ed0a4bb6b947c86694363dd22
+  releaseVersion: 3.1.1
+  configChecksum: 6bb01a280f201aef690a143470be97f0
   repoURL: https://github.com/gr4vy/gr4vy-csharp.git
   installationURL: https://github.com/gr4vy/gr4vy-csharp
   published: true
 persistentEdits:
-  generation_id: d04bf1ee-ca93-48fc-9355-6d6ffcbc5b25
-  pristine_commit_hash: 294770c8b9a62d7416457072b3e638341a714420
-  pristine_tree_hash: 46d3e112d7762ada0fe4184d424a69ea8e15df92
+  generation_id: c291174d-8953-40ab-9846-2cf96c5e7353
+  pristine_commit_hash: 143655eb83072a7c747e87cad775348c26925254
+  pristine_tree_hash: 853cd8618d92ebbd24453a78d087a4318298c44f
 features:
   csharp:
     additionalDependencies: 0.1.0
@@ -1642,8 +1642,8 @@ trackedFiles:
     pristine_git_object: 0aeba86c142f899bc657d559092da5e73d2f2b3c
   docs/Models/Components/TransactionConnectionOptions.md:
     id: 4cb8597cc3b4
-    last_write_checksum: sha1:1825135f11fb65eddb107138af79e91171188d7a
-    pristine_git_object: a697317d8bac91298532c2da4270273700c2e9ed
+    last_write_checksum: sha1:5d317e9164456e894e7d8655a502256a4852aaba
+    pristine_git_object: a8b695374ccc5c5edbe5c02f3478cc7058b4449e
   docs/Models/Components/TransactionCreate.md:
     id: d1e261241de9
     last_write_checksum: sha1:ae033de55417c77b5f31fc1351704b60cff81747
@@ -2678,8 +2678,8 @@ trackedFiles:
     pristine_git_object: 47e4aae45de7f5d7a69eb67926a50ce82051de38
   src/Gr4vy/Gr4vy.csproj:
     id: 76fb0924ceb4
-    last_write_checksum: sha1:616026a5b32ec1b2b7413b493f0ffc337c2c22d1
-    pristine_git_object: 5c817286070f829c710cd8933be2b525d7211881
+    last_write_checksum: sha1:ce1447284c4b1ed1e4b171c9760a32826a9d22d2
+    pristine_git_object: cb8fd4baab1ab9209fc2bafbd21042542b1cca7a
   src/Gr4vy/Gr4vySDK.cs:
     id: 78d019c58e3f
     last_write_checksum: sha1:1329745e8de14d5b163d6f9bca08c61bec9ca82c
@@ -4290,8 +4290,8 @@ trackedFiles:
     pristine_git_object: 030347cbeb428e3fc45b826969aaca47a5b9813f
   src/Gr4vy/Models/Components/TransactionConnectionOptions.cs:
     id: d588699e12a3
-    last_write_checksum: sha1:3e1b20d3d0f17e4e094d65a41cc2b32821b08bdf
-    pristine_git_object: e1d390818ca55e1daceeac1f6d23107e1171dd14
+    last_write_checksum: sha1:346caa1a9f43dda69d38e1802173795c38528687
+    pristine_git_object: 55070cac87aad8704d2312f35eec40c032a49118
   src/Gr4vy/Models/Components/TransactionCreate.cs:
     id: 87491918b33e
     last_write_checksum: sha1:0764d99937ab586f25768f3eeb45d2eb8d05d03b
@@ -5146,8 +5146,8 @@ trackedFiles:
     pristine_git_object: a7053ccd58775f2c7ff2f6401ba068fb96871c48
   src/Gr4vy/SDKConfig.cs:
     id: 0e727b36146b
-    last_write_checksum: sha1:bf64c24eb8af9b87ae30dd522fae17476c40ce86
-    pristine_git_object: 55413ec77dab7e84b23a145a1fb4dbf6735ea4fb
+    last_write_checksum: sha1:5e80ba4ed7b492d8259e069afb1c44f407f75294
+    pristine_git_object: 412c65a18ed0fac5e1843e34a86f01611df1a4fb
   src/Gr4vy/Sessions.cs:
     id: c84a7fed2fbf
     last_write_checksum: sha1:1f2b7e0e8d27eba9688df32b3cc9fa7067b1b7e8
@@ -5186,8 +5186,8 @@ trackedFiles:
     pristine_git_object: 43995931e0ad9691940abd0276c53a38720baf63
   src/Gr4vy/Utils/Constants.cs:
     id: ad1333e279e9
-    last_write_checksum: sha1:5536bee1e2ed126b118870b5106afb850cb479f2
-    pristine_git_object: 2b09747bb8f92532e349130365ac7073e35c455b
+    last_write_checksum: sha1:d939960d202aeb185c11bbbd453e843ce1ca1056
+    pristine_git_object: a029dddf9f72d7046f68fc2eb32edf5219ff249c
   src/Gr4vy/Utils/DecimalStrConverter.cs:
     id: e52059f09f9a
     last_write_checksum: sha1:30c79fed5d459d48e9c6083d5cfe4ee23356478b
@@ -9708,12 +9708,7 @@ examples:
           application/json: {"type": "error", "code": "gateway_timeout", "status": 504, "message": "Request could not be processed"}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: |
-  ## Breaking changes:
-  * `Gr4vy.Models.Requests.Body` is renamed to `CreatePaymentMethodBody`, and `BodyType` to `CreatePaymentMethodBodyType`. Update the name where you call `Gr4vy.PaymentMethods.CreateAsync()`.
-
-  ## Csharp SDK Changes:
-  * `Gr4vy.MerchantAccounts.NetworkTokenEnrollments.Create()`: **Added**
+releaseNotes: "## Csharp SDK Changes:\n* `Gr4vy.Transactions.Create()`: \n  *  `request.transactionCreate.ConnectionOptions.StripeBancontact` **Added**\n* `Gr4vy.Transactions.Update()`: \n  *  `request.transactionUpdate.ConnectionOptions.StripeBancontact` **Added**\n* `Gr4vy.PaymentLinks.Create()`: \n  *  `request.paymentLinkCreate.ConnectionOptions.StripeBancontact` **Added**\n"
 generatedFiles:
   - .gitattributes
   - Gr4vy.sln

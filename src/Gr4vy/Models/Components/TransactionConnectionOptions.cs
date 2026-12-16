@@ -465,6 +465,13 @@ namespace Gr4vy.Models.Components
         public bool ShouldSerializeStripeAffirm() => StripeAffirm.IsSet;
 
         /// <summary>
+        /// Custom options to be passed to the `stripe-bancontact` connector.
+        /// </summary>
+        [JsonProperty("stripe-bancontact", Required = Newtonsoft.Json.Required.Default, NullValueHandling = NullValueHandling.Include)]
+        public OptionalNullable<StripeOptions?> StripeBancontact { get; set; }
+        public bool ShouldSerializeStripeBancontact() => StripeBancontact.IsSet;
+
+        /// <summary>
         /// Custom options to be passed to the `stripe-card` connector.
         /// </summary>
         [JsonProperty("stripe-card", Required = Newtonsoft.Json.Required.Default, NullValueHandling = NullValueHandling.Include)]
