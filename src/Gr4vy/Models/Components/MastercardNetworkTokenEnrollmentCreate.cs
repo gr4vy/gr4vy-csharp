@@ -15,6 +15,12 @@ namespace Gr4vy.Models.Components
     public class MastercardNetworkTokenEnrollmentCreate
     {
         /// <summary>
+        /// Accept a registration that already exists with the card scheme, whoever registered it, instead of failing with `already_registered`. For Visa, the enrollment then succeeds straight away; for Mastercard, the existing program is updated with the details sent.
+        /// </summary>
+        [JsonProperty("accept_existing_registration", Required = Newtonsoft.Json.Required.DisallowNull)]
+        public bool? AcceptExistingRegistration { get; set; } = false;
+
+        /// <summary>
         /// The card scheme to enroll the merchant account with.
         /// </summary>
         [JsonProperty("scheme", Required = Newtonsoft.Json.Required.Always)]
