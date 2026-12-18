@@ -144,17 +144,27 @@ jobs:
           NUGET_API_KEY: ${{ steps.nuget.outputs.NUGET_API_KEY }}
         run: dotnet nuget push "out/*.nupkg" --api-key "$NUGET_API_KEY" --source https://api.nuget.org/v3/index.json
 
-      - name: Create the GitHub release
+      - name: Write the release notes
         env:
-          GH_TOKEN: ${{ steps.app.outputs.token }}
           VERSION: ${{ needs.gate.outputs.version }}
-          SHA: ${{ github.event.workflow_run.head_sha || github.sha }}
         run: |
           {
             echo "[Gr4vy $VERSION](https://www.nuget.org/packages/Gr4vy/$VERSION)"
             echo
             yq -r '.releaseNotes // ""' .speakeasy/gen.lock
           } > release-notes.md
+
+      - name: Add a summary to the release notes
+        uses: gr4vy/sdk-release/release-notes@61788a0d52105b3465082b4ef5a87aee54e4a08b
+        with:
+          file: release-notes.md
+
+      - name: Publish the GitHub release
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+          VERSION: ${{ needs.gate.outputs.version }}
+          SHA: ${{ github.event.workflow_run.head_sha || github.sha }}
+        run: |
           gh release create "v$VERSION" --repo "$GITHUB_REPOSITORY" --target "$SHA" \
             --title "csharp - v$VERSION" --notes-file release-notes.md
 
