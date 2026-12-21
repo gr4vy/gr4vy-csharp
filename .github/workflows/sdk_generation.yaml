@@ -51,6 +51,7 @@ jobs:
           pr_creation_pat: ${{ steps.app.outputs.token }}
           speakeasy_api_key: ${{ secrets.SPEAKEASY_API_KEY }}
           mode: pr
+          signed_commits: true
           target: csharp
           force: ${{ github.event.inputs.force }}
           set_version: ${{ github.event.inputs.set_version }}
@@ -61,7 +62,7 @@ jobs:
       # takes the label when it runs again.
       - name: Pick the version bump
         id: bump
-        uses: gr4vy/sdk-release/version-bump@9909204285f82e26eeea6cc020b224c35791724d
+        uses: gr4vy/sdk-release/version-bump@19886b1058464ad928ea0125711e774e21e97889
         with:
           sdk: csharp
           token: ${{ steps.app.outputs.token }}
@@ -75,6 +76,7 @@ jobs:
           pr_creation_pat: ${{ steps.app.outputs.token }}
           speakeasy_api_key: ${{ secrets.SPEAKEASY_API_KEY }}
           mode: pr
+          signed_commits: true
           target: csharp
           force: true
           set_version: ${{ github.event.inputs.set_version }}
